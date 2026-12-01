@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 28/11/2026 00:50 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 01/12/2026 00:47 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1885 especies, incluidos 88 acciones y 971 CEDEARs.
+**Universo:** 1864 especies, incluidos 88 acciones y 959 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 1. **Indicadores técnicos validados:** 3.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 1. **Indicadores técnicos validados:** 0.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,7 +18,7 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **LOMA** | $3.070,00 | -3.07% | 37 | [La pericia sobre el incendio en el jardín de Loma Negra confirmó que el origen fue un desperfec](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZjluZ3Q2ZnU1b3BmZXNrMmFVeElFTEh5M1hXTHpHbzdBaGVYSFNpbzhNOW1lSlR5QlpaeGR4dzVlQzBLbXdVenBMTTNHRExvZUtEcHhSU3pKOFFJQ2NwengwekhyQnVHTTM0dW9pYUV0ZmxaajlmZm9GbkhRODI0WFBNVFJMbVVsU25ZX2pDX0FlTXpjR2lLWEJmQU5SMmdOOEZpNDhoWXBsMWdLY2FOVy1vb2FzMS0zZUlfR1p6UkdGbzh1NTM0TVlHSHBqU2dOclNHWXhxZ0hoWkVCVy1pYThyYVVWTEU1VTJibGNUUjF0U3c?oc=5) | No hay entrada confirmada |
+| **IRSA** | $1.985,00 | -3.64% | 20 | [Fondos generados por las operaciones de IRSA Inversiones Y Representaciones S.A. Global Deposit](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSF9tb0lDSHdUR0l6Qk1idWN5TnRyal91TWRsRm5tbF8zZkc2UlVWM3BfNW1kY01oOXhaRUlST3RrRXczX1FwRFZpb2JfcUo2Ynpldk83QlNfai1MZVVJdUJUay1mbkhxNnlKMnlZSmlZZzhkR0ZPMXJaa3JIdEdMbG5URTB6VG5QTU11NExXVQ?oc=5) | No hay entrada confirmada |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 

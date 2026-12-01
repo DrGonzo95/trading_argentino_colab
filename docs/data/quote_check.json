@@ -1,19 +1,28 @@
 {
-  "generated_at": "2026-11-28T00:51:01.983920-03:00",
+  "generated_at": "2026-12-01T00:47:30.711810-03:00",
   "source_name": "Gio Bursatil (independiente de IOL)",
   "source_url": "https://giobursatil.com.ar/cotizaciones/",
   "method": "Comparación de cierre por símbolo y fecha de mercado, NO precio ejecutable",
   "state": "PARTIAL_INDEPENDENT_EOD",
-  "asof": "2026-11-27",
-  "checked": 1,
-  "matched": 1,
+  "asof": "2026-11-30",
+  "checked": 2,
+  "matched": 2,
   "discrepancies": 0,
   "prices": {
-    "ECOG": {
-      "historical_close": 2038.0,
-      "independent_close": 2030.0,
-      "market_date": "2026-11-27",
-      "difference_pct": 0.3925,
+    "SUPV": {
+      "historical_close": 1864.0,
+      "independent_close": 1873.0,
+      "market_date": "2026-11-30",
+      "difference_pct": 0.4828,
+      "status": "MATCH",
+      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
+      "independent_provider": "Gio Bursatil"
+    },
+    "TGNO4": {
+      "historical_close": 2705.0,
+      "independent_close": 2705.0,
+      "market_date": "2026-11-30",
+      "difference_pct": 0.0,
       "status": "MATCH",
       "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
       "independent_provider": "Gio Bursatil"
