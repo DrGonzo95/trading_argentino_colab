@@ -2,9 +2,9 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 02/12/2026 08:45 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 02/12/2026 14:23 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1873 especies, incluidos 88 acciones y 963 CEDEARs.
+**Universo:** 1875 especies, incluidos 88 acciones y 965 CEDEARs.
 
 **Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 6. **Indicadores técnicos validados:** 1.
 
@@ -18,12 +18,12 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BMA** | $9.220,00 | -4.85% | 46 | [INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA ](https://aif2.cnv.gov.ar/Presentations/publicview/3367A915-511C-45F6-8E07-A1C605978B19) | No hay entrada confirmada |
-| **BHIP** | $199,00 | -3.16% | 42 | [INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - AVISO DE PAGO ON RADIADORES (AVALISTAS)](https://aif2.cnv.gov.ar/Presentations/publicview/5DA56094-7865-4772-8016-120FF16F9389) | No hay entrada confirmada |
-| **EDN** | $1.125,00 | -6.56% | 37 | [OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE PAGO TOTAL OBLIGACIÓN NEGOCIABLE CLASE 3](https://aif2.cnv.gov.ar/Presentations/publicview/FBE8786A-26BA-4442-93C1-F6AA86108C01) | No hay entrada confirmada |
-| **SUPV** | $1.741,00 | -6.59% | 37 | [INFORMACIÓN FINANCIERA - AVISO DE PAGO DE LAS OBLIGACIONES NEGOCIABLES SERIE II DE RADIADORES P](https://aif2.cnv.gov.ar/Presentations/publicview/298518E9-4E8B-4314-A129-B77ED51CB7E6) | No hay entrada confirmada |
-| **BBAR** | $5.210,00 | -7.37% | 29 | [El riesgo país supera los 1.120 puntos y el ADR de BBVA Argentina cae más de 9% en Wall Street ](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ1NEZ21kamF6MHY2YXM5NWNfbFZjV0VJUjlrYXFDMjJUcV9KeEFvVkdUYjFaa0VKSjNuTGY5SDk0OFNQV0VENDlCU3FlbkRLbFh3S2dFOVYtMUlaZS1FMlo1OEZwSlJpSlNyZE5YMnQ2cFBUeWJ0ZFVpdUNXYVNROE1NbnZYd0kzRlJLOW04RmlXNlp1SGRIM1dXTktFUlBWaFZXZHJoMVA2VG9HcGdsTjBEUkkzV1drOEEzN1R0WEZwS09RWnM3U3lRUmNEcE55eWJYTVJKaDlYdE5ZczkxMWdaYkRqVEpBNmc?oc=5) | No hay entrada confirmada |
-| **GGAL** | $4.782,50 | -6.86% | 29 | [Grupo Financiero Galicia ADR no cumple estimados de BPA en Q3 2026 - Investing.com México - Fin](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWwwU1ZNZ2lxTHBGeHJNbDBVVTZuM2cxMVNDZGZzRldOQk5fY2ZDRkhLOUpUSzQ0eVhoQVljZWhwMWtDNWVMUkE0ZEpsM1NpZEFaTTd0R2h2OWgzc0Y1VzRkLWVqRk10elU1alhpZnByZkdrWS1xWDVpMHAyZGxaa2sxaXZaYlVLczdMeXFORkZwdXp4ckZCRHNiTW9qdXI0dFNULTJZc3RITTZ6bENWRDBxS2dfUWI5Y0pqZ3ln?oc=5) | No hay entrada confirmada |
+| **BMA** | $8.900,00 | -3.36% | 43 | [INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA ](https://aif2.cnv.gov.ar/Presentations/publicview/9195C40A-966F-4AB5-B839-2E58136057DA) | No hay entrada confirmada |
+| **EDN** | $1.071,00 | -4.63% | 37 | [Educación y energía: Edenor recibió un reconocimiento por su programa Edenorchicos - Futuro Sus](https://news.google.com/rss/articles/CBMitgFBVV95cUxPalAtOW5tWmphU1hzQm9tWnhrN1FvaVNtY3hwTTdNcThNaExVdWhISk1LbFNLaFRHbWhzX0d2NVNOZFE5N0swWTZFNG1PSDRKTnNyc2QxaXgtUmZYVkttaWdua3paUmFCcTRMZEo0U1lGUUFIY2dablF1SHpDTkp2YW92cmxTNzZ4UWYyN0JwRUVFOFV4S2tDU2FzNjZveFpkcFBnNE81RG9ocFg3MUcyV2hYdVlLdw?oc=5) | No hay entrada confirmada |
+| **SUPV** | $1.676,00 | -3.23% | 37 | [INFORMACIÓN FINANCIERA - AVISO DE PAGO DE LAS OBLIGACIONES NEGOCIABLES SERIE II DE RADIADORES P](https://aif2.cnv.gov.ar/Presentations/publicview/298518E9-4E8B-4314-A129-B77ED51CB7E6) | No hay entrada confirmada |
+| **BBAR** | $5.000,00 | -3.84% | 29 | [El riesgo país supera los 1.120 puntos y el ADR de BBVA Argentina cae más de 9% en Wall Street ](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ1NEZ21kamF6MHY2YXM5NWNfbFZjV0VJUjlrYXFDMjJUcV9KeEFvVkdUYjFaa0VKSjNuTGY5SDk0OFNQV0VENDlCU3FlbkRLbFh3S2dFOVYtMUlaZS1FMlo1OEZwSlJpSlNyZE5YMnQ2cFBUeWJ0ZFVpdUNXYVNROE1NbnZYd0kzRlJLOW04RmlXNlp1SGRIM1dXTktFUlBWaFZXZHJoMVA2VG9HcGdsTjBEUkkzV1drOEEzN1R0WEZwS09RWnM3U3lRUmNEcE55eWJYTVJKaDlYdE5ZczkxMWdaYkRqVEpBNmc?oc=5) | No hay entrada confirmada |
+| **GGAL** | $4.562,50 | -4.60% | 29 | [Grupo Financiero Galicia ADR no cumple estimados de BPA en Q3 2026 - Investing.com México - Fin](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWwwU1ZNZ2lxTHBGeHJNbDBVVTZuM2cxMVNDZGZzRldOQk5fY2ZDRkhLOUpUSzQ0eVhoQVljZWhwMWtDNWVMUkE0ZEpsM1NpZEFaTTd0R2h2OWgzc0Y1VzRkLWVqRk10elU1alhpZnByZkdrWS1xWDVpMHAyZGxaa2sxaXZaYlVLczdMeXFORkZwdXp4ckZCRHNiTW9qdXI0dFNULTJZc3RITTZ6bENWRDBxS2dfUWI5Y0pqZ3ln?oc=5) | No hay entrada confirmada |
+| **FERR** | $15,15 | -3.19% | 16 | [Ferrum Health gobernará la IA aplicada a imágenes médicas en los 16 hospitales de AHN - Unite.A](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVdNYWxOa2twbHpiZGl3bTF5NVJMd2RkUFlwVUhKdV9nYU93YzhsSWRtemh1MTZjdW5adUNIM3dMX05tS0gtWTZWaVJncm1pT01pOUNnZzhMSXpDUGlfdmpPeXMtSmxfZGZGSjZUMkkwaHBaaUg1a2kyMjlsRFdJWGppYkdEdXh4QjlpRQ?oc=5) | No hay entrada confirmada |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
@@ -31,7 +31,7 @@ La coincidencia entre una caída y una noticia no demuestra relación causal ni 
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BOLT** | $67,00 | +1.82% | 30.8 | [OTRA INFORMACIÓN DEL ADMINSITRADO - BOLDT S.A. - INFORMACIÓN RELEVANTE ANUNCIA OPA OBLIGATORIA](https://aif2.cnv.gov.ar/Presentations/publicview/8878944B-6C50-4E35-92DA-7B41C554E3DF) | No hay entrada confirmada |
+| **BOLT** | $65,80 | -1.49% | 26.8 | [OTRA INFORMACIÓN DEL ADMINSITRADO - BOLDT S.A. - INFORMACIÓN RELEVANTE ANUNCIA OPA OBLIGATORIA](https://aif2.cnv.gov.ar/Presentations/publicview/8878944B-6C50-4E35-92DA-7B41C554E3DF) | No hay entrada confirmada |
 
 ## Cómo interpretar el listado
 
