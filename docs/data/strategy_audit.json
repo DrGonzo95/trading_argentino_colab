@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:23:18.224892-03:00",
+  "generated_at": "2026-12-03T12:50:17.459447-03:00",
   "method": "RSI14 crosses above 35, closing price above EMA200. Signal at close. Next session OPEN, ATR14 stop 1.2x / target 3.5x, max hold 14 sessions.",
   "basis": "Unadjusted public daily candles from locally cached IOL BCBA; not independently matched to official settlement, adjustments, bid/ask or corporate actions.",
   "version": "frozen-rsi35-v1",
@@ -45,24 +45,24 @@
     "SUPV": "salto diario >35%, revisar ajuste corporativo",
     "URA": "menos de 400 ruedas o datos incompletos"
   },
-  "split_date": "2026-01-22",
+  "split_date": "2026-01-26",
   "train": {
-    "trades": 2,
+    "trades": 3,
     "win_rate_pct": 0.0,
-    "mean_net_pct": -7.101,
-    "median_net_pct": -7.101,
+    "mean_net_pct": -7.668,
+    "median_net_pct": -8.801,
     "profit_factor": 0.0,
-    "max_drawdown_pct": -13.76,
-    "hypothetical_sequential_return_pct": -13.76
+    "max_drawdown_pct": -21.35,
+    "hypothetical_sequential_return_pct": -21.35
   },
   "test": {
-    "trades": 12,
-    "win_rate_pct": 16.67,
-    "mean_net_pct": -6.749,
-    "median_net_pct": -8.243,
-    "profit_factor": 0.038,
-    "max_drawdown_pct": -57.2,
-    "hypothetical_sequential_return_pct": -57.2
+    "trades": 11,
+    "win_rate_pct": 18.18,
+    "mean_net_pct": -6.563,
+    "median_net_pct": -7.686,
+    "profit_factor": 0.042,
+    "max_drawdown_pct": -53.07,
+    "hypothetical_sequential_return_pct": -53.07
   },
   "sample_ok": false,
   "status": "EXPLORATORY_NOT_PROVEN",
@@ -76,16 +76,6 @@
     "Resultados por operación, no rendimiento de cartera diversificada"
   ],
   "test_trades_recent": [
-    {
-      "symbol": "BHIP",
-      "signal_date": "2026-01-21",
-      "entry_date": "2026-01-22",
-      "exit_date": "2026-02-04",
-      "entry": 493.493,
-      "exit": 456.5492,
-      "return_pct": -8.8007,
-      "exit_reason": "stop"
-    },
     {
       "symbol": "PLTR",
       "signal_date": "2026-02-03",

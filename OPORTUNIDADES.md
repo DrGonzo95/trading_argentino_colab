@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 02/12/2026 14:23 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 03/12/2026 12:50 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1875 especies, incluidos 88 acciones y 965 CEDEARs.
+**Universo:** 1868 especies, incluidos 88 acciones y 961 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 6. **Indicadores técnicos validados:** 1.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 4. **Indicadores técnicos validados:** 2.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,12 +18,10 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BMA** | $8.900,00 | -3.36% | 43 | [INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA ](https://aif2.cnv.gov.ar/Presentations/publicview/9195C40A-966F-4AB5-B839-2E58136057DA) | No hay entrada confirmada |
-| **EDN** | $1.071,00 | -4.63% | 37 | [Educación y energía: Edenor recibió un reconocimiento por su programa Edenorchicos - Futuro Sus](https://news.google.com/rss/articles/CBMitgFBVV95cUxPalAtOW5tWmphU1hzQm9tWnhrN1FvaVNtY3hwTTdNcThNaExVdWhISk1LbFNLaFRHbWhzX0d2NVNOZFE5N0swWTZFNG1PSDRKTnNyc2QxaXgtUmZYVkttaWdua3paUmFCcTRMZEo0U1lGUUFIY2dablF1SHpDTkp2YW92cmxTNzZ4UWYyN0JwRUVFOFV4S2tDU2FzNjZveFpkcFBnNE81RG9ocFg3MUcyV2hYdVlLdw?oc=5) | No hay entrada confirmada |
-| **SUPV** | $1.676,00 | -3.23% | 37 | [INFORMACIÓN FINANCIERA - AVISO DE PAGO DE LAS OBLIGACIONES NEGOCIABLES SERIE II DE RADIADORES P](https://aif2.cnv.gov.ar/Presentations/publicview/298518E9-4E8B-4314-A129-B77ED51CB7E6) | No hay entrada confirmada |
-| **BBAR** | $5.000,00 | -3.84% | 29 | [El riesgo país supera los 1.120 puntos y el ADR de BBVA Argentina cae más de 9% en Wall Street ](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ1NEZ21kamF6MHY2YXM5NWNfbFZjV0VJUjlrYXFDMjJUcV9KeEFvVkdUYjFaa0VKSjNuTGY5SDk0OFNQV0VENDlCU3FlbkRLbFh3S2dFOVYtMUlaZS1FMlo1OEZwSlJpSlNyZE5YMnQ2cFBUeWJ0ZFVpdUNXYVNROE1NbnZYd0kzRlJLOW04RmlXNlp1SGRIM1dXTktFUlBWaFZXZHJoMVA2VG9HcGdsTjBEUkkzV1drOEEzN1R0WEZwS09RWnM3U3lRUmNEcE55eWJYTVJKaDlYdE5ZczkxMWdaYkRqVEpBNmc?oc=5) | No hay entrada confirmada |
-| **GGAL** | $4.562,50 | -4.60% | 29 | [Grupo Financiero Galicia ADR no cumple estimados de BPA en Q3 2026 - Investing.com México - Fin](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWwwU1ZNZ2lxTHBGeHJNbDBVVTZuM2cxMVNDZGZzRldOQk5fY2ZDRkhLOUpUSzQ0eVhoQVljZWhwMWtDNWVMUkE0ZEpsM1NpZEFaTTd0R2h2OWgzc0Y1VzRkLWVqRk10elU1alhpZnByZkdrWS1xWDVpMHAyZGxaa2sxaXZaYlVLczdMeXFORkZwdXp4ckZCRHNiTW9qdXI0dFNULTJZc3RITTZ6bENWRDBxS2dfUWI5Y0pqZ3ln?oc=5) | No hay entrada confirmada |
-| **FERR** | $15,15 | -3.19% | 16 | [Ferrum Health gobernará la IA aplicada a imágenes médicas en los 16 hospitales de AHN - Unite.A](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVdNYWxOa2twbHpiZGl3bTF5NVJMd2RkUFlwVUhKdV9nYU93YzhsSWRtemh1MTZjdW5adUNIM3dMX05tS0gtWTZWaVJncm1pT01pOUNnZzhMSXpDUGlfdmpPeXMtSmxfZGZGSjZUMkkwaHBaaUg1a2kyMjlsRFdJWGppYkdEdXh4QjlpRQ?oc=5) | No hay entrada confirmada |
+| **BHIP** | $187,00 | -3.85% | 42 | [INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - AVISO DE PAGO ON RADIADORES (AVALISTAS)](https://aif2.cnv.gov.ar/Presentations/publicview/5DA56094-7865-4772-8016-120FF16F9389) | No hay entrada confirmada |
+| **TECO2** | $3.730,00 | -3.49% | 31 | [El Gobierno autorizó la compra de Telefónica por Telecom Argentina: cómo será la fusión y qué f](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb21xbVV0ZlZxVmJseVpvV2djTHFuVFJRNlFPM2pVVDh6XzRIaEJoWU01REc1UTRIMm90eW1qWDNDSXNHc1dFUFltVV9MZ0RfQk9GTm04QzVoYXFOYk4zTXRiTUtSaXVjMGV6QXdTTTlQdHdRZHpYZEdHQm82eWs5V2JtY1c4YXlpakxfY2NjbFFZREdqVTh1elVuOVkwWkZGaVRyc2lnRVNDQjF4SEpNRWo0SUpQdDN2aU5CMHVPOFFrWVdGd1A0TWtrVDlKWGRjbUlUV1pPQ0Z1U3B30gHkAUFVX3lxTFBuV3pvSk5QTWhHQzBRS1k5X1hVNm1yaFBMZUljblJhOENVOVA0WXV5RVlpanlzT0RGSFN6NGtDZFVaQzVqRXZLYkhQVUlhUFdrbVUtNUZHcTM2MnpHcjVZbmtHcHJ6VXY1SXNlYWVwcm5wMkJMOHJlUW80SnRIVGdKekhuZFF2bnFibmlSZFA4SjRZQTJkUVJBTTh0anhkbjYxOFItTHlfbUYyUHpmQzVYekdYM3FaazhIcmdtVEl2djgwUERqZ3g5eHpINmVTeEgyUDhZcmRmVURHYmlFMXJjT2FFMQ?oc=5) | No hay entrada confirmada |
+| **YPFD** | $5.790,00 | -3.74% | 28 | [OTRA INFORMACIÓN DEL ADMINSITRADO - YPF - HECHO RELEVANTE - ARGENTINA LNG FID - 20261130](https://aif2.cnv.gov.ar/Presentations/publicview/AB50AC0B-D61F-4536-9EAE-7195F8FF44BB) | No hay entrada confirmada |
+| **CELU** | $144,00 | -4.00% | 19 | [Investigan al empresario salteño José Urtubey por presuntas irregularidades en Celulosa Argenti](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVV9yLUlBS3Q3UWIxUjF4cEhsT0pLUTVub3B5eGhid1ZKZHU5cThncEtBQXhVZEdCQ29lTmg4WW1OOWdzZV91NXlKNmMwOEkwRWh1NHJOYXd6MGYxN05EdmxOeGlORXd0c3JCTTRhU0tCd3daX0R5LWFHWFdCb2hacG5wN3FKUlltZGRIMkgxSkJ4bEhQVlFLdi02THdxMDZubXRuVlJQXzJJeS1OYUgxVzR4djByd1dzbENj?oc=5) | No hay entrada confirmada |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
@@ -31,7 +29,7 @@ La coincidencia entre una caída y una noticia no demuestra relación causal ni 
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BOLT** | $65,80 | -1.49% | 26.8 | [OTRA INFORMACIÓN DEL ADMINSITRADO - BOLDT S.A. - INFORMACIÓN RELEVANTE ANUNCIA OPA OBLIGATORIA](https://aif2.cnv.gov.ar/Presentations/publicview/8878944B-6C50-4E35-92DA-7B41C554E3DF) | No hay entrada confirmada |
+| **BOLT** | $65,00 | -2.40% | 26.8 | [OTRA INFORMACIÓN DEL ADMINSITRADO - BOLDT S.A. - INFORMACIÓN RELEVANTE ANUNCIA OPA OBLIGATORIA](https://aif2.cnv.gov.ar/Presentations/publicview/8878944B-6C50-4E35-92DA-7B41C554E3DF) | No hay entrada confirmada |
 
 ## Cómo interpretar el listado
 
