@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 04/12/2026 07:59 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 04/12/2026 18:28 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1868 especies, incluidos 88 acciones y 958 CEDEARs.
+**Universo:** 1862 especies, incluidos 88 acciones y 956 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 7. **Indicadores técnicos validados:** 3.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 1. **Indicadores técnicos validados:** 3.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,13 +18,7 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BMA** | $8.705,00 | -3.49% | 46 | [INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA ](https://aif2.cnv.gov.ar/Presentations/publicview/58C8ADC2-7254-4A4A-BFF6-5EEEDD37C7A3) | No hay entrada confirmada |
-| **BPAT** | $1.410,00 | -3.09% | 39 | [HECHO RELEVANTE](https://aif2.cnv.gov.ar/Presentations/publicview/4B9EA8F6-73E4-49B3-9584-4EBA7C3AAE23) | No hay entrada confirmada |
-| **BBAR** | $4.890,00 | -3.07% | 37 | [INFORMACIÓN FINANCIERA - FIANZAS, AVALES Y GARANTÍAS OTORGADOS POR BANCO BBVA ARGENTINA S.A. AL](https://aif2.cnv.gov.ar/Presentations/publicview/80FE285E-DDE7-444C-9E1E-B8CFFC329356) | No hay entrada confirmada |
-| **SUPV** | $1.617,00 | -4.82% | 37 | [INFORMACIÓN FINANCIERA - AVISO DE PAGO DE LAS OBLIGACIONES NEGOCIABLES SERIE II DE RADIADORES P](https://aif2.cnv.gov.ar/Presentations/publicview/298518E9-4E8B-4314-A129-B77ED51CB7E6) | No hay entrada confirmada |
-| **TECO2** | $3.615,00 | -6.46% | 34 | [Telecom Argentina SA: precio objetivo a 12 meses baja a $17.6; potencial subida del 69% - Tradi](https://news.google.com/rss/articles/CBMibEFVX3lxTFAxYkZ4THBaZkRmeWlvb3NYVk9pNjhoRkxHbXlhT0ZqbXE2TGRfc3Fxc3dLUmE5a05PNm40bjJBNS1IbTlub05mcnliYVdFMGtBZzl2VFVSSndIRjZTWjM4RzBTa0N3OHdCWTdKTQ?oc=5) | No hay entrada confirmada |
-| **PAMP** | $4.307,50 | -3.09% | 29 | [Pampa Energía presentó su futura planta de fertilizantes en Ingeniero White: una inversión de U](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ2FtczVNV0JyZFBIam5FQnhmYk4ydjlLZ211OEZBWTI1dGNBOUZYYUY1SG80c3dLZ0c4WUZUYXdCWG95S1JfbWhBUm14MXhTSG9jTXdZVDlNaml3ajJFSjVCTUo3Q0xFNFlwcFJtY09yY015blNhVVNsV0lsdUgyR1hWMEZ2cGlCV0swdGVNcUM5WUM4V2cxZEdhM0RzeVZxcVU0enZXUm9iV3lZZ1ZQOTdQODlLbHo3R3lUdWlzYTlSNlpCa1RZM3NGaDcwRk4wZG0tRlJWa01IbWNkbkx1LUFid3RkaEZD?oc=5) | No hay entrada confirmada |
-| **YPFD** | $5.695,00 | -5.32% | 28 | [OTRA INFORMACIÓN DEL ADMINSITRADO - YPF - HECHO RELEVANTE - ARGENTINA LNG FID - 20261130](https://aif2.cnv.gov.ar/Presentations/publicview/AB50AC0B-D61F-4536-9EAE-7195F8FF44BB) | No hay entrada confirmada |
+| **RICH** | $1.515,00 | -4.11% | 21 | [OTRA INFORMACIÓN DEL ADMINSITRADO - INFORMA MODIFICACIÓN DE DESIGNACIÓN DE RESPONSABLE DE RELAC](https://aif2.cnv.gov.ar/Presentations/publicview/1C1B552E-AB37-4005-A1C8-EE519B4FD78C) | No hay entrada confirmada |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
@@ -32,7 +26,7 @@ La coincidencia entre una caída y una noticia no demuestra relación causal ni 
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BOLT** | $66,80 | +0.30% | 30.8 | [OTRA INFORMACIÓN DEL ADMINSITRADO - BOLDT S.A. - INFORMACIÓN RELEVANTE ANUNCIA OPA OBLIGATORIA](https://aif2.cnv.gov.ar/Presentations/publicview/8878944B-6C50-4E35-92DA-7B41C554E3DF) | No hay entrada confirmada |
+| **BOLT** | $67,00 | +0.29% | 30.8 | [OTRA INFORMACIÓN DEL ADMINSITRADO - BOLDT S.A. - INFORMACIÓN RELEVANTE ANUNCIA OPA OBLIGATORIA](https://aif2.cnv.gov.ar/Presentations/publicview/8878944B-6C50-4E35-92DA-7B41C554E3DF) | No hay entrada confirmada |
 
 ## Cómo interpretar el listado
 
