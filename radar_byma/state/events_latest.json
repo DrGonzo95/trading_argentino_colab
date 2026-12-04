@@ -1,11 +1,16 @@
 {
-  "revisado_en": "2026-12-04T05:57:23.916641-03:00",
+  "revisado_en": "2026-12-04T18:31:38.172906-03:00",
   "total_acciones_panel": 88,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {},
+  "errores": {
+    "rss_SEMI": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22SEMINO%22+%28ac",
+    "rss_VALO": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22GRUPO+FINANCIER",
+    "rss_BBAR": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22BBVA+ARGENTINA%",
+    "rss_BPAT": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22BANCO+PATAGONIA"
+  },
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -50,29 +55,28 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 235,
-  "hechos_cnv_coincidentes": 33,
+  "total_hechos_cnv": 367,
+  "hechos_cnv_coincidentes": 36,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 32,
+  "noticias_con_nombre_coincidente": 42,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
-      "documentos_cnv": 10,
-      "titulares": 3,
+      "documentos_cnv": 9,
+      "titulares": 6,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
-        "recompra",
-        "resultados_balance"
+        "recompra"
       ],
       "prioridad_lectura": 100,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
       "ticker": "BYMA",
-      "documentos_cnv": 8,
+      "documentos_cnv": 10,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [
@@ -95,17 +99,6 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "BBAR",
-      "documentos_cnv": 2,
-      "titulares": 1,
-      "social_no_verificado": 0,
-      "temas": [
-        "financiamiento"
-      ],
-      "prioridad_lectura": 66,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
       "ticker": "LONG",
       "documentos_cnv": 1,
       "titulares": 6,
@@ -117,16 +110,7 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "METR",
-      "documentos_cnv": 0,
-      "titulares": 10,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 60,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
-      "ticker": "YPFD",
+      "ticker": "BBAR",
       "documentos_cnv": 2,
       "titulares": 0,
       "social_no_verificado": 0,
@@ -135,12 +119,52 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "TECO2",
-      "documentos_cnv": 1,
-      "titulares": 2,
+      "ticker": "BHIP",
+      "documentos_cnv": 2,
+      "titulares": 0,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 42,
+      "prioridad_lectura": 60,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "CELU",
+      "documentos_cnv": 1,
+      "titulares": 4,
+      "social_no_verificado": 0,
+      "temas": [
+        "riesgo"
+      ],
+      "prioridad_lectura": 54,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "METR",
+      "documentos_cnv": 0,
+      "titulares": 9,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 54,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "PAMP",
+      "documentos_cnv": 0,
+      "titulares": 9,
+      "social_no_verificado": 0,
+      "temas": [
+        "produccion"
+      ],
+      "prioridad_lectura": 54,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "TECO2",
+      "documentos_cnv": 1,
+      "titulares": 3,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 48,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
@@ -173,28 +197,6 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "LOMA",
-      "documentos_cnv": 1,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [
-        "recompra"
-      ],
-      "prioridad_lectura": 30,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "PAMP",
-      "documentos_cnv": 0,
-      "titulares": 5,
-      "social_no_verificado": 0,
-      "temas": [
-        "produccion"
-      ],
-      "prioridad_lectura": 30,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
       "ticker": "RICH",
       "documentos_cnv": 1,
       "titulares": 0,
@@ -204,13 +206,13 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "CELU",
-      "documentos_cnv": 0,
-      "titulares": 2,
+      "ticker": "TGSU2",
+      "documentos_cnv": 1,
+      "titulares": 0,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 12,
-      "estado": "INVESTIGAR_NOTICIAS"
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     }
   ],
   "restricciones": [
