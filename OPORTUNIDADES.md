@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 04/12/2026 18:28 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 05/12/2026 00:03 (Argentina); hora real de negociación desconocida.
 
 **Universo:** 1862 especies, incluidos 88 acciones y 956 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 1. **Indicadores técnicos validados:** 3.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 1. **Indicadores técnicos validados:** 2.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -26,7 +26,7 @@ La coincidencia entre una caída y una noticia no demuestra relación causal ni 
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BOLT** | $67,00 | +0.29% | 30.8 | [OTRA INFORMACIÓN DEL ADMINSITRADO - BOLDT S.A. - INFORMACIÓN RELEVANTE ANUNCIA OPA OBLIGATORIA](https://aif2.cnv.gov.ar/Presentations/publicview/8878944B-6C50-4E35-92DA-7B41C554E3DF) | No hay entrada confirmada |
+| — | — | — | — | Sin señales que cumplan la clasificación | — |
 
 ## Cómo interpretar el listado
 
