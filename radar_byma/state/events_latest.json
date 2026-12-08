@@ -1,11 +1,14 @@
 {
-  "revisado_en": "2026-12-05T00:41:02.536596-03:00",
+  "revisado_en": "2026-12-08T00:02:17.039119-03:00",
   "total_acciones_panel": 88,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {},
+  "errores": {
+    "rss_HARG": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22HOLCIM+ARGENTIN",
+    "rss_IRSA": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22IRSA+INVERSIONE"
+  },
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -50,16 +53,16 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 373,
-  "hechos_cnv_coincidentes": 41,
+  "total_hechos_cnv": 257,
+  "hechos_cnv_coincidentes": 26,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 48,
+  "noticias_con_nombre_coincidente": 44,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
-      "documentos_cnv": 11,
+      "documentos_cnv": 6,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [
@@ -71,7 +74,7 @@
     },
     {
       "ticker": "BYMA",
-      "documentos_cnv": 10,
+      "documentos_cnv": 6,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [
@@ -96,30 +99,10 @@
     {
       "ticker": "EDN",
       "documentos_cnv": 1,
-      "titulares": 10,
+      "titulares": 11,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 90,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "LONG",
-      "documentos_cnv": 1,
-      "titulares": 6,
-      "social_no_verificado": 0,
-      "temas": [
-        "produccion"
-      ],
-      "prioridad_lectura": 66,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "BBAR",
-      "documentos_cnv": 2,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 60,
+      "prioridad_lectura": 96,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
@@ -132,6 +115,18 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
+      "ticker": "PAMP",
+      "documentos_cnv": 0,
+      "titulares": 10,
+      "social_no_verificado": 0,
+      "temas": [
+        "financiamiento",
+        "produccion"
+      ],
+      "prioridad_lectura": 60,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
       "ticker": "SUPV",
       "documentos_cnv": 2,
       "titulares": 0,
@@ -141,54 +136,11 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "TECO2",
-      "documentos_cnv": 1,
-      "titulares": 4,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 54,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "LOMA",
-      "documentos_cnv": 1,
-      "titulares": 3,
-      "social_no_verificado": 0,
-      "temas": [
-        "produccion",
-        "recompra"
-      ],
-      "prioridad_lectura": 48,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
       "ticker": "METR",
-      "documentos_cnv": 0,
-      "titulares": 8,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 48,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
-      "ticker": "PAMP",
-      "documentos_cnv": 0,
-      "titulares": 8,
-      "social_no_verificado": 0,
-      "temas": [
-        "produccion"
-      ],
-      "prioridad_lectura": 48,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
-      "ticker": "LEDE",
       "documentos_cnv": 0,
       "titulares": 6,
       "social_no_verificado": 0,
-      "temas": [
-        "resultados_balance"
-      ],
+      "temas": [],
       "prioridad_lectura": 36,
       "estado": "INVESTIGAR_NOTICIAS"
     },
@@ -211,6 +163,55 @@
       "temas": [],
       "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "IRSA",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "recompra"
+      ],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "LOMA",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "recompra"
+      ],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "TGSU2",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "LONG",
+      "documentos_cnv": 0,
+      "titulares": 4,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 24,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "TECO2",
+      "documentos_cnv": 0,
+      "titulares": 3,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 18,
+      "estado": "INVESTIGAR_NOTICIAS"
     }
   ],
   "restricciones": [
