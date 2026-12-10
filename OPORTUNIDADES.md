@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 09/12/2026 03:38 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 10/12/2026 01:04 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1856 especies, incluidos 88 acciones y 954 CEDEARs.
+**Universo:** 1864 especies, incluidos 88 acciones y 958 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 2. **Indicadores técnicos validados:** 3.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 3.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,8 +18,7 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **SUPV** | $1.700,00 | -3.68% | 31 | [INFORMACIÓN FINANCIERA - BANCO SUPERVIELLE S.A. - HECHO RELEVANTE - CALIFICACIÓN MOODYS](https://aif2.cnv.gov.ar/Presentations/publicview/F1629E75-F441-4668-819B-22495E576B62) | No hay entrada confirmada |
-| **RICH** | $1.460,00 | -3.63% | 21 | [OTRA INFORMACIÓN DEL ADMINSITRADO - INFORMA MODIFICACIÓN DE DESIGNACIÓN DE RESPONSABLE DE RELAC](https://aif2.cnv.gov.ar/Presentations/publicview/1C1B552E-AB37-4005-A1C8-EE519B4FD78C) | No hay entrada confirmada |
+| — | — | — | — | Sin señales que cumplan la clasificación | — |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
