@@ -1,7 +1,7 @@
 {
-  "analizado": "2026-12-08T21:10:41.613496-03:00",
-  "events_stored": 789,
-  "newly_observed": 9,
+  "analizado": "2026-12-10T01:17:36.173179-03:00",
+  "events_stored": 809,
+  "newly_observed": 20,
   "ticker_prices_available": 28,
   "lexicon_quality": "LOW, audit headlines manually; NOT a trained or validated sentiment model",
   "study": {
