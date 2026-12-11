@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 10/12/2026 07:19 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 11/12/2026 03:33 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1864 especies, incluidos 88 acciones y 958 CEDEARs.
+**Universo:** 1876 especies, incluidos 88 acciones y 963 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 3.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 1. **Indicadores técnicos validados:** 3.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,7 +18,7 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| — | — | — | — | Sin señales que cumplan la clasificación | — |
+| **LOMA** | $3.252,50 | -3.41% | 42 | [INFORMACIÓN SOCIETARIA - HECHO RELEVANTE - NUEVOS PLANES DENTRO DE LOS PROGRAMAS DE INCENTIVO E](https://aif2.cnv.gov.ar/Presentations/publicview/B9625A6F-FAD7-45D4-9C8A-D67FCF14AF1A) | No hay entrada confirmada |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
