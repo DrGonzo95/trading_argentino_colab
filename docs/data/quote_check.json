@@ -1,77 +1,13 @@
 {
-  "generated_at": "2026-12-15T07:46:37.286880-03:00",
+  "generated_at": "2026-12-15T12:59:54.637498-03:00",
   "source_name": "Gio Bursatil (independiente de IOL)",
   "source_url": "https://giobursatil.com.ar/cotizaciones/",
   "method": "Comparación de cierre por símbolo y fecha de mercado, NO precio ejecutable",
-  "state": "PARTIAL_INDEPENDENT_EOD",
-  "asof": "2026-12-14",
-  "checked": 7,
-  "matched": 5,
-  "discrepancies": 2,
-  "prices": {
-    "ALUA": {
-      "historical_close": 862.5,
-      "independent_close": 873.5,
-      "market_date": "2026-12-14",
-      "difference_pct": 1.2754,
-      "status": "DIVERGENCE",
-      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
-      "independent_provider": "Gio Bursatil"
-    },
-    "BYMA": {
-      "historical_close": 232.75,
-      "independent_close": 233.5,
-      "market_date": "2026-12-14",
-      "difference_pct": 0.3222,
-      "status": "MATCH",
-      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
-      "independent_provider": "Gio Bursatil"
-    },
-    "CRES": {
-      "historical_close": 1491.0,
-      "independent_close": 1484.0,
-      "market_date": "2026-12-14",
-      "difference_pct": 0.4695,
-      "status": "MATCH",
-      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
-      "independent_provider": "Gio Bursatil"
-    },
-    "EDN": {
-      "historical_close": 1236.0,
-      "independent_close": 1240.0,
-      "market_date": "2026-12-14",
-      "difference_pct": 0.3236,
-      "status": "MATCH",
-      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
-      "independent_provider": "Gio Bursatil"
-    },
-    "GGAL": {
-      "historical_close": 4980.0,
-      "independent_close": 5010.0,
-      "market_date": "2026-12-14",
-      "difference_pct": 0.6024,
-      "status": "DIVERGENCE",
-      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
-      "independent_provider": "Gio Bursatil"
-    },
-    "PAMP": {
-      "historical_close": 4597.5,
-      "independent_close": 4620.0,
-      "market_date": "2026-12-14",
-      "difference_pct": 0.4894,
-      "status": "MATCH",
-      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
-      "independent_provider": "Gio Bursatil"
-    },
-    "TXAR": {
-      "historical_close": 706.5,
-      "independent_close": 709.5,
-      "market_date": "2026-12-14",
-      "difference_pct": 0.4246,
-      "status": "MATCH",
-      "historical_provider": "IOL public historical daily BCBA (no corporate-action adjustments)",
-      "independent_provider": "Gio Bursatil"
-    }
-  },
-  "error": null
+  "state": "UNAVAILABLE",
+  "asof": null,
+  "checked": 0,
+  "matched": 0,
+  "discrepancies": 0,
+  "prices": {},
+  "error": "ValueError: La tabla de cotizaciones líderes no está disponible en el HTML."
 }
