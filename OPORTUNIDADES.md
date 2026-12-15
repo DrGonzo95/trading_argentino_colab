@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 12/12/2026 08:48 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 15/12/2026 07:46 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1881 especies, incluidos 88 acciones y 969 CEDEARs.
+**Universo:** 1883 especies, incluidos 87 acciones y 967 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 1. **Indicadores técnicos validados:** 0.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 0.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,7 +18,7 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **BPAT** | $1.470,00 | -3.92% | 40 | [OTRA INFORMACIÓN DEL ADMINSITRADO - INFORME DE CALIFICACIÓN – “RÉGIMEN PYME CNV GARANTIZADA Y O](https://aif2.cnv.gov.ar/Presentations/publicview/65A2CF03-9805-43ED-87FA-A86DFA9C2CA3) | No hay entrada confirmada |
+| — | — | — | — | Sin señales que cumplan la clasificación | — |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
