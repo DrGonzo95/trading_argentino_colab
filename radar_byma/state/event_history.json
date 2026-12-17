@@ -14366,6 +14366,68 @@
       "first_seen": "2026-12-17T15:30:13.094933-03:00",
       "asof_usable": "2026-12-17T15:30:13.094933-03:00",
       "no_es_recomendacion": true
+    },
+    "9282a13b9d1b8af944069606959bd5aa8957aa466ec4177f56bc8283b0729120": {
+      "ticker": "BMA",
+      "published": "2026-12-17T18:41:00-03:00",
+      "title": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/AD3BB545-A823-4CB6-A9D7-D828747F4D8B",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-17T19:53:25.041786-03:00",
+      "asof_usable": "2026-12-17T19:53:25.041786-03:00",
+      "no_es_recomendacion": true
+    },
+    "0dcea0ca8e0c9ec961e6c71eda98679dd58d1f02f58ed64f71586c64ca45fd0a": {
+      "ticker": "BYMA",
+      "published": "2026-12-17T18:22:00-03:00",
+      "title": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B83A4234-7344-47F8-A290-C34E59B0A1F0",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-17T19:53:25.041786-03:00",
+      "asof_usable": "2026-12-17T19:53:25.041786-03:00",
+      "no_es_recomendacion": true
+    },
+    "22ed0224be8235a5a9b68111d634155e2793b4c60a246c05c4641c1448622854": {
+      "ticker": "TECO2",
+      "published": "2026-12-16T12:19:00-03:00",
+      "title": "Telecom Argentina anuncia el pago de un dividendo en efectivo abonable el 29 de diciembre de 2026 - MarketScreener España",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdmZpVVRaTnNZV1FoUV9EbjJtX2s4d3RwTkVpOURsdnIxVkFnQ2xPRU9nRWFzeHd2eXIxX20tc2Y2b0xNNHNwcHNrbUJlY0NqQW45U3FtUWpFV0NWVEdFS2VfaXJkZGlOaGdDeHFJelZVeXpueFFjak93LWtrWTNQUVFndXA0RWZkTnBGY2NUNGNGdDJQTVpfT2VSQ3ZjdTFjb1kzNU5NakZRSm5RcE9VSEE0MzYtQ1BoXzd3cll6MDdHSEtWUkJzNUN2RnNuRHYwN01yTGpJbHJYZkx4bl9PNVhxeEI1VHhu?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[\"dividendos\"]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0.4,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [
+        "dividendo"
+      ],
+      "first_seen": "2026-12-17T19:53:25.041786-03:00",
+      "asof_usable": "2026-12-17T19:53:25.041786-03:00",
+      "no_es_recomendacion": true
+    },
+    "4cd31437db8d282cf1dabb69137105d7430ed30ced6d2c67711f76e7489a40e2": {
+      "ticker": "FERR",
+      "published": "2026-12-17T18:09:22-03:00",
+      "title": "1000 EUR a FRM - de euro a Ferrum Network Tipo de cambio en vivo - Bleap",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sRnRBcldrTDRKRE5tc1UyRzNFYTNmQ0p2WDBWaDIxZHFQa1oxeGUzaVVMQnZEbUM3QVFVMXpNYm5nd1M1NVFfNEU3NndwNlFpeVgtbDl2ZlZ0ek9PdEhDV3JyZE1pTC0tcE93Z0w0Zw?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-17T19:53:25.041786-03:00",
+      "asof_usable": "2026-12-17T19:53:25.041786-03:00",
+      "no_es_recomendacion": true
     }
   }
 }
