@@ -14107,6 +14107,66 @@
       "first_seen": "2026-12-16T18:50:14.645580-03:00",
       "asof_usable": "2026-12-16T18:50:14.645580-03:00",
       "no_es_recomendacion": true
+    },
+    "4def4d1f948d7086e4aca50fae4ef236326636d0d66519aaf4d8360c58eb51f9": {
+      "ticker": "BMA",
+      "published": "2026-12-16T18:39:00-03:00",
+      "title": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/A9CF08F9-7519-49DA-8164-4A56BC157D27",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-16T23:32:32.731923-03:00",
+      "asof_usable": "2026-12-16T23:32:32.731923-03:00",
+      "no_es_recomendacion": true
+    },
+    "c31b6b5f61b69a8d612a21b6ffa2ddff066f97e5952dc1d57ed7c4394f2a1816": {
+      "ticker": "BYMA",
+      "published": "2026-12-16T18:33:00-03:00",
+      "title": "OTRA INFORMACIÓN DEL ADMINSITRADO - HECHO RELEVANTE - BYMA INFORMA ADQUISICION DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/44EEE536-694C-4795-8F4D-68BA8E020E2D",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-16T23:32:32.731923-03:00",
+      "asof_usable": "2026-12-16T23:32:32.731923-03:00",
+      "no_es_recomendacion": true
+    },
+    "5635cb74d81d49cd567dd05b256abef9d4d856f44a9c5b2a65d60725c6e7babf": {
+      "ticker": "LEDE",
+      "published": "2026-12-14T22:45:00-03:00",
+      "title": "Christian Ledesma anunció su retiro - Vértigo Motorsport",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONzBHcXFKU1hxaW1DUERweU1lc0NRNVRqeEdtc1ZBVE5FMUpiTG1BV0V5NXhrcmRiMHdnTUVKa3dudDdBVDFQai0xMzBFcUlHdTQxQmdoT0xxamtpY1ZCcHM1YmEycmNxSGwyWHlGeDZZZ1RhUk5XaFpLNEZEY0F5VnhjQ0ZhQQ?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-16T23:32:32.731923-03:00",
+      "asof_usable": "2026-12-16T23:32:32.731923-03:00",
+      "no_es_recomendacion": true
+    },
+    "1afff93d4ccb01888e52fad7bd5241cc5145340e76fc5c9038f7e4e684cfa1df": {
+      "ticker": "PAMP",
+      "published": "2026-12-16T20:26:15-03:00",
+      "title": "Pampa Energía consigue US$ 1.585 millones para construir su planta de urea en Bahía Blanca - La Nueva Provincia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0tYMUk0VENVaXgxbXAxNXp1WGlZdlNSbnZ5MjE3NEhyUGNJOGg1Y3dUS1lCYVN5NjdJeWRXeTRsdDhHVGdfaFdKQUloeXFwdUJ1NnFodkFPN3B6cGZsRWpPa09oT292dENDYjFXbDVaTjZwb0lmTkJ3ZmNSMWJpSnVYOGhkUGJLWHVtUmNpQ0pLWEhmZF92dVJMNk5EdHlra1lXVWl3azZZNGRQRmxRMlQxOWhhOGRTa0gtbFYtMnFaaW5ZLXg3b1NWd0JFSTRfOVE?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-16T23:32:32.731923-03:00",
+      "asof_usable": "2026-12-16T23:32:32.731923-03:00",
+      "no_es_recomendacion": true
     }
   }
 }

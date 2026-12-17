@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-16T18:50:00.438550-03:00",
+  "revisado_en": "2026-12-16T23:32:17.937531-03:00",
   "total_acciones_panel": 87,
   "acciones_mapeadas_a_emisora": 45,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -53,7 +53,7 @@
   "total_hechos_cnv": 200,
   "hechos_cnv_coincidentes": 36,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 61,
+  "noticias_con_nombre_coincidente": 59,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
@@ -145,12 +145,12 @@
     {
       "ticker": "LEDE",
       "documentos_cnv": 0,
-      "titulares": 11,
+      "titulares": 10,
       "social_no_verificado": 0,
       "temas": [
         "resultados_balance"
       ],
-      "prioridad_lectura": 66,
+      "prioridad_lectura": 60,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
@@ -198,10 +198,10 @@
     {
       "ticker": "FERR",
       "documentos_cnv": 0,
-      "titulares": 4,
+      "titulares": 3,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 24,
+      "prioridad_lectura": 18,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
