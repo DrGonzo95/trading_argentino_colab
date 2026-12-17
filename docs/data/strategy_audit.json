@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:14:44.202948-03:00",
+  "generated_at": "2026-12-17T15:22:15.313829-03:00",
   "method": "RSI14 crosses above 35, closing price above EMA200. Signal at close. Next session OPEN, ATR14 stop 1.2x / target 3.5x, max hold 14 sessions.",
   "basis": "Unadjusted public daily candles from locally cached IOL BCBA; not independently matched to official settlement, adjustments, bid/ask or corporate actions.",
   "version": "frozen-rsi35-v1",
@@ -45,7 +45,7 @@
     "SUPV": "salto diario >35%, revisar ajuste corporativo",
     "URA": "menos de 400 ruedas o datos incompletos"
   },
-  "split_date": "2026-02-02",
+  "split_date": "2026-02-03",
   "train": {
     "trades": 3,
     "win_rate_pct": 0.0,
@@ -56,13 +56,13 @@
     "hypothetical_sequential_return_pct": -21.35
   },
   "test": {
-    "trades": 11,
-    "win_rate_pct": 18.18,
-    "mean_net_pct": -6.563,
-    "median_net_pct": -7.686,
-    "profit_factor": 0.042,
-    "max_drawdown_pct": -53.07,
-    "hypothetical_sequential_return_pct": -53.07
+    "trades": 12,
+    "win_rate_pct": 16.67,
+    "mean_net_pct": -7.053,
+    "median_net_pct": -8.36,
+    "profit_factor": 0.036,
+    "max_drawdown_pct": -58.91,
+    "hypothetical_sequential_return_pct": -58.91
   },
   "sample_ok": false,
   "status": "EXPLORATORY_NOT_PROVEN",
@@ -184,6 +184,16 @@
       "entry": 94119.025,
       "exit": 86625.0,
       "return_pct": -9.27003,
+      "exit_reason": "gap_stop"
+    },
+    {
+      "symbol": "CRM",
+      "signal_date": "2026-11-24",
+      "entry_date": "2026-11-25",
+      "exit_date": "2026-12-03",
+      "entry": 19229.21,
+      "exit": 17080.0,
+      "return_pct": -12.43887,
       "exit_reason": "gap_stop"
     }
   ]
