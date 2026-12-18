@@ -1,11 +1,13 @@
 {
-  "revisado_en": "2026-12-18T15:11:56.075431-03:00",
-  "total_acciones_panel": 87,
+  "revisado_en": "2026-12-18T19:10:01.145903-03:00",
+  "total_acciones_panel": 88,
   "acciones_mapeadas_a_emisora": 45,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {},
+  "errores": {
+    "rss_IRSA": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22IRSA+INVERSIONE"
+  },
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -20,6 +22,7 @@
     "DOME",
     "ECOG",
     "ECOGD",
+    "EDLH",
     "EDND",
     "FIPL",
     "GAMI",
@@ -50,16 +53,16 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 226,
-  "hechos_cnv_coincidentes": 33,
+  "total_hechos_cnv": 234,
+  "hechos_cnv_coincidentes": 40,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 53,
+  "noticias_con_nombre_coincidente": 51,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
-      "documentos_cnv": 8,
+      "documentos_cnv": 10,
       "titulares": 3,
       "social_no_verificado": 0,
       "temas": [
@@ -71,7 +74,7 @@
     },
     {
       "ticker": "BYMA",
-      "documentos_cnv": 8,
+      "documentos_cnv": 12,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [
@@ -127,18 +130,6 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "METR",
-      "documentos_cnv": 0,
-      "titulares": 13,
-      "social_no_verificado": 0,
-      "temas": [
-        "produccion",
-        "resultados_balance"
-      ],
-      "prioridad_lectura": 78,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
       "ticker": "CGPA2",
       "documentos_cnv": 2,
       "titulares": 0,
@@ -147,6 +138,27 @@
         "produccion"
       ],
       "prioridad_lectura": 60,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "METR",
+      "documentos_cnv": 0,
+      "titulares": 10,
+      "social_no_verificado": 0,
+      "temas": [
+        "produccion",
+        "resultados_balance"
+      ],
+      "prioridad_lectura": 60,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "CRES",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
@@ -161,12 +173,12 @@
     {
       "ticker": "LEDE",
       "documentos_cnv": 0,
-      "titulares": 4,
+      "titulares": 5,
       "social_no_verificado": 0,
       "temas": [
         "resultados_balance"
       ],
-      "prioridad_lectura": 24,
+      "prioridad_lectura": 30,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
@@ -198,15 +210,6 @@
     },
     {
       "ticker": "GGAL",
-      "documentos_cnv": 0,
-      "titulares": 2,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 12,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
-      "ticker": "SUPV",
       "documentos_cnv": 0,
       "titulares": 2,
       "social_no_verificado": 0,
