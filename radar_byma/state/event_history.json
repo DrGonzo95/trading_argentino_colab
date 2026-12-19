@@ -14918,6 +14918,21 @@
       "first_seen": "2026-12-18T19:10:18.011983-03:00",
       "asof_usable": "2026-12-18T19:10:18.011983-03:00",
       "no_es_recomendacion": true
+    },
+    "2c008d2a3413277a0cd01a1fc0933ea49d7e3c3b107aad4ddbd1975355ee76f4": {
+      "ticker": "CVH",
+      "published": "2026-12-18T19:13:00-03:00",
+      "title": "INFORMACIÓN FINANCIERA - COBRO DE DIVIDENDOS DE LA SUBSIDIARIA TELECOM ARGENTINA S.A.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/CF4868D8-FE7A-4F81-9937-D6E0F00C972F",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"dividendos\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-18T22:25:00.066068-03:00",
+      "asof_usable": "2026-12-18T22:25:00.066068-03:00",
+      "no_es_recomendacion": true
     }
   }
 }

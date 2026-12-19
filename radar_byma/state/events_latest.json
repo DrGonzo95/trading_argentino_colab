@@ -1,13 +1,11 @@
 {
-  "revisado_en": "2026-12-18T19:10:01.145903-03:00",
+  "revisado_en": "2026-12-18T22:24:45.158238-03:00",
   "total_acciones_panel": 88,
   "acciones_mapeadas_a_emisora": 45,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {
-    "rss_IRSA": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22IRSA+INVERSIONE"
-  },
+  "errores": {},
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -54,9 +52,9 @@
     "YPFDD"
   ],
   "total_hechos_cnv": 234,
-  "hechos_cnv_coincidentes": 40,
+  "hechos_cnv_coincidentes": 41,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 51,
+  "noticias_con_nombre_coincidente": 48,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
@@ -98,7 +96,7 @@
     {
       "ticker": "PAMP",
       "documentos_cnv": 4,
-      "titulares": 13,
+      "titulares": 12,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -143,13 +141,13 @@
     {
       "ticker": "METR",
       "documentos_cnv": 0,
-      "titulares": 10,
+      "titulares": 8,
       "social_no_verificado": 0,
       "temas": [
         "produccion",
         "resultados_balance"
       ],
-      "prioridad_lectura": 60,
+      "prioridad_lectura": 48,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
@@ -158,6 +156,17 @@
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "CVH",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "dividendos"
+      ],
       "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
@@ -173,12 +182,12 @@
     {
       "ticker": "LEDE",
       "documentos_cnv": 0,
-      "titulares": 5,
+      "titulares": 4,
       "social_no_verificado": 0,
       "temas": [
         "resultados_balance"
       ],
-      "prioridad_lectura": 30,
+      "prioridad_lectura": 24,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
@@ -191,25 +200,16 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "ALUA",
-      "documentos_cnv": 0,
-      "titulares": 2,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 12,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
       "ticker": "BPAT",
       "documentos_cnv": 0,
-      "titulares": 2,
+      "titulares": 3,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 12,
+      "prioridad_lectura": 18,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "GGAL",
+      "ticker": "ALUA",
       "documentos_cnv": 0,
       "titulares": 2,
       "social_no_verificado": 0,
