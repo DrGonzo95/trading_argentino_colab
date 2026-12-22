@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:15:19.756700-03:00",
+  "generated_at": "2026-12-22T16:53:45.918329-03:00",
   "method": "RSI14 crosses above 35, closing price above EMA200. Signal at close. Next session OPEN, ATR14 stop 1.2x / target 3.5x, max hold 14 sessions.",
   "basis": "Unadjusted public daily candles from locally cached IOL BCBA; not independently matched to official settlement, adjustments, bid/ask or corporate actions.",
   "version": "frozen-rsi35-v1",
@@ -45,24 +45,24 @@
     "SUPV": "salto diario >35%, revisar ajuste corporativo",
     "URA": "menos de 400 ruedas o datos incompletos"
   },
-  "split_date": "2026-02-04",
+  "split_date": "2026-02-05",
   "train": {
-    "trades": 3,
+    "trades": 4,
     "win_rate_pct": 0.0,
-    "mean_net_pct": -7.668,
-    "median_net_pct": -8.801,
+    "mean_net_pct": -7.661,
+    "median_net_pct": -8.221,
     "profit_factor": 0.0,
-    "max_drawdown_pct": -21.35,
-    "hypothetical_sequential_return_pct": -21.35
+    "max_drawdown_pct": -27.36,
+    "hypothetical_sequential_return_pct": -27.36
   },
   "test": {
-    "trades": 12,
-    "win_rate_pct": 16.67,
-    "mean_net_pct": -7.053,
-    "median_net_pct": -8.36,
-    "profit_factor": 0.036,
-    "max_drawdown_pct": -58.91,
-    "hypothetical_sequential_return_pct": -58.91
+    "trades": 11,
+    "win_rate_pct": 18.18,
+    "mean_net_pct": -6.999,
+    "median_net_pct": -9.033,
+    "profit_factor": 0.04,
+    "max_drawdown_pct": -55.51,
+    "hypothetical_sequential_return_pct": -55.51
   },
   "sample_ok": false,
   "status": "EXPLORATORY_NOT_PROVEN",
@@ -76,16 +76,6 @@
     "Resultados por operación, no rendimiento de cartera diversificada"
   ],
   "test_trades_recent": [
-    {
-      "symbol": "PLTR",
-      "signal_date": "2026-02-03",
-      "entry_date": "2026-02-04",
-      "exit_date": "2026-02-04",
-      "entry": 78078.0,
-      "exit": 73151.8208,
-      "return_pct": -7.64054,
-      "exit_reason": "stop"
-    },
     {
       "symbol": "BHIP",
       "signal_date": "2026-02-06",

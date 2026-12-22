@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 22/12/2026 00:15 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 22/12/2026 16:53 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1903 especies, incluidos 89 acciones y 974 CEDEARs.
+**Universo:** 1910 especies, incluidos 89 acciones y 978 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 1.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 2. **Indicadores técnicos validados:** 2.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,7 +18,8 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| — | — | — | — | Sin señales que cumplan la clasificación | — |
+| **METR** | $2.450,00 | -4.57% | 37 | [Explosión en Lanús frena la toma de control de Metrogas - Diario Huarpe](https://news.google.com/rss/articles/CBMivgFBVV95cUxNV3Y3UGlwejJNYWZsa2VEZFhsRHY5SkhaQldyVjdZUDY3Z01LSHBMT2sxczR3a0hNazNjZDN0M0s3bm1GYWR2cEVidndwZWtFdEJfc0VxcS1lQzJCWWdiN2NxbVJuOUVJZDBrbkZuRXRjTUJpLVNVX0YzMDNBSVh5cEh5VDRwWTNzeW5LczRoY3JBQWRUUl9aZ25JdkJzZTlIbnQ5QW5WTXpmd3B6Z1VIQjJtNm5qcVBFWDhZMExB?oc=5) | No hay entrada confirmada |
+| **MOLI** | $2.475,00 | -3.32% | 23 | [De los alimentos vegetales a los espumantes: las seis adquisiciones de Molinos Río de la Plata ](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUhwYVpId2xCbzRQR2FhT1BZQXYxRjhoaEdYc21SRjNZUFdCbExnWnZmOHpYS21peWVWT3o3T2pRM2FMV2lLOTQ5NGdCdGo0RTZZM1hkNHcyR0RlZU4wbVFrSHowWDFGcmNXUGtITU1DYWV1WE8yOWhUdDRMVFZaRThvRzRiUQ?oc=5) | No hay entrada confirmada |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
