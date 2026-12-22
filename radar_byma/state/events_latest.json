@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-22T00:22:34.420250-03:00",
+  "revisado_en": "2026-12-22T16:57:07.621803-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -51,10 +51,10 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 174,
-  "hechos_cnv_coincidentes": 27,
+  "total_hechos_cnv": 202,
+  "hechos_cnv_coincidentes": 28,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 45,
+  "noticias_con_nombre_coincidente": 44,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
@@ -83,6 +83,17 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
+      "ticker": "IRSA",
+      "documentos_cnv": 4,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "recompra"
+      ],
+      "prioridad_lectura": 100,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
       "ticker": "CTIO",
       "documentos_cnv": 3,
       "titulares": 1,
@@ -91,17 +102,6 @@
         "produccion"
       ],
       "prioridad_lectura": 96,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "IRSA",
-      "documentos_cnv": 3,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [
-        "recompra"
-      ],
-      "prioridad_lectura": 90,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
@@ -138,22 +138,22 @@
     {
       "ticker": "FERR",
       "documentos_cnv": 1,
-      "titulares": 2,
+      "titulares": 3,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 42,
+      "prioridad_lectura": 48,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "LEDE",
-      "documentos_cnv": 0,
-      "titulares": 7,
+      "ticker": "LOMA",
+      "documentos_cnv": 1,
+      "titulares": 2,
       "social_no_verificado": 0,
       "temas": [
-        "resultados_balance"
+        "recompra"
       ],
       "prioridad_lectura": 42,
-      "estado": "INVESTIGAR_NOTICIAS"
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
       "ticker": "CRES",
@@ -167,15 +167,15 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "LOMA",
-      "documentos_cnv": 1,
-      "titulares": 1,
+      "ticker": "LEDE",
+      "documentos_cnv": 0,
+      "titulares": 6,
       "social_no_verificado": 0,
       "temas": [
-        "recompra"
+        "resultados_balance"
       ],
       "prioridad_lectura": 36,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "CVH",
