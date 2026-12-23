@@ -1,13 +1,11 @@
 {
-  "revisado_en": "2026-12-22T21:33:52.028693-03:00",
+  "revisado_en": "2026-12-23T16:38:18.601845-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {
-    "rss_CARC": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22CARBOCLOR%22+%2"
-  },
+  "errores": {},
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -53,17 +51,17 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 221,
-  "hechos_cnv_coincidentes": 37,
+  "total_hechos_cnv": 214,
+  "hechos_cnv_coincidentes": 35,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 44,
+  "noticias_con_nombre_coincidente": 37,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
       "documentos_cnv": 8,
-      "titulares": 0,
+      "titulares": 4,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -74,7 +72,7 @@
     },
     {
       "ticker": "BYMA",
-      "documentos_cnv": 12,
+      "documentos_cnv": 10,
       "titulares": 2,
       "social_no_verificado": 0,
       "temas": [
@@ -86,8 +84,8 @@
     },
     {
       "ticker": "CTIO",
-      "documentos_cnv": 4,
-      "titulares": 1,
+      "documentos_cnv": 5,
+      "titulares": 0,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -109,17 +107,6 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "PAMP",
-      "documentos_cnv": 0,
-      "titulares": 13,
-      "social_no_verificado": 0,
-      "temas": [
-        "financiamiento"
-      ],
-      "prioridad_lectura": 78,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
       "ticker": "CRES",
       "documentos_cnv": 2,
       "titulares": 1,
@@ -129,15 +116,6 @@
         "recompra",
         "resultados_balance"
       ],
-      "prioridad_lectura": 66,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "METR",
-      "documentos_cnv": 1,
-      "titulares": 6,
-      "social_no_verificado": 0,
-      "temas": [],
       "prioridad_lectura": 66,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
@@ -153,64 +131,62 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "FERR",
-      "documentos_cnv": 1,
-      "titulares": 3,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 48,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "LOMA",
+      "ticker": "TGSU2",
       "documentos_cnv": 1,
       "titulares": 2,
       "social_no_verificado": 0,
-      "temas": [
-        "recompra"
-      ],
+      "temas": [],
       "prioridad_lectura": 42,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
+      "ticker": "TRAN",
+      "documentos_cnv": 0,
+      "titulares": 7,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 42,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
       "ticker": "CVH",
       "documentos_cnv": 1,
-      "titulares": 0,
+      "titulares": 1,
       "social_no_verificado": 0,
       "temas": [
         "dividendos"
       ],
-      "prioridad_lectura": 30,
+      "prioridad_lectura": 36,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "LEDE",
+      "ticker": "BBAR",
       "documentos_cnv": 0,
       "titulares": 5,
       "social_no_verificado": 0,
-      "temas": [
-        "resultados_balance"
-      ],
+      "temas": [],
       "prioridad_lectura": 30,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "TGSU2",
+      "ticker": "LOMA",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "recompra"
+      ],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "METR",
       "documentos_cnv": 1,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [],
       "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "EDN",
-      "documentos_cnv": 0,
-      "titulares": 4,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 24,
-      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "BOLT",
@@ -222,6 +198,24 @@
         "resultados_balance"
       ],
       "prioridad_lectura": 18,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "EDN",
+      "documentos_cnv": 0,
+      "titulares": 3,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 18,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "FERR",
+      "documentos_cnv": 0,
+      "titulares": 2,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 12,
       "estado": "INVESTIGAR_NOTICIAS"
     }
   ],
