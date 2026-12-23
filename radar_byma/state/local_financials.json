@@ -63,22 +63,22 @@
     },
     "CARC": {
       "status": "NOT_VERIFIED",
-      "checked_at": "2026-12-17T15:25:11.976704-03:00",
+      "checked_at": "2026-12-23T16:35:11.818746-03:00",
       "reason": "ValueError: Missing required annual income/balance/cashflows"
     },
     "CECO2": {
       "status": "NOT_VERIFIED",
-      "checked_at": "2026-12-17T15:25:11.976704-03:00",
+      "checked_at": "2026-12-23T16:35:11.818746-03:00",
       "reason": "ValueError: Missing required annual income/balance/cashflows"
     },
     "CELU": {
       "status": "NOT_VERIFIED",
-      "checked_at": "2026-12-17T15:25:11.976704-03:00",
+      "checked_at": "2026-12-23T16:35:11.818746-03:00",
       "reason": "ValueError: Missing required annual income/balance/cashflows"
     },
     "CEPU": {
       "status": "NOT_VERIFIED",
-      "checked_at": "2026-12-17T15:25:11.976704-03:00",
+      "checked_at": "2026-12-23T16:35:11.818746-03:00",
       "reason": "ValueError: Missing required annual income/balance/cashflows"
     },
     "CGPA2": {
@@ -343,7 +343,7 @@
     },
     "INAG": {
       "status": "NOT_VERIFIED",
-      "checked_at": "2026-12-17T15:25:11.976704-03:00",
+      "checked_at": "2026-12-23T16:35:11.818746-03:00",
       "reason": "ValueError: Missing required annual income/balance/cashflows"
     },
     "EDLH": {
@@ -352,7 +352,7 @@
       "reason": "HTTPError: 404 Client Error: Not Found for url: https://stockanalysis.com/quote/bcba/EDLH/financials/"
     }
   },
-  "last_run": "2026-12-23T00:18:52.061521-03:00",
+  "last_run": "2026-12-23T16:35:11.818746-03:00",
   "source": "stockanalysis.com/quote/bcba (third-party summary; ARS millions)",
   "all_listed": 70
 }
