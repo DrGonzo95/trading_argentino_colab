@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 22/12/2026 16:53 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 22/12/2026 21:25 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1910 especies, incluidos 89 acciones y 978 CEDEARs.
+**Universo:** 1911 especies, incluidos 89 acciones y 978 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 2. **Indicadores técnicos validados:** 2.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 3. **Indicadores técnicos validados:** 2.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,8 +18,9 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **METR** | $2.450,00 | -4.57% | 37 | [Explosión en Lanús frena la toma de control de Metrogas - Diario Huarpe](https://news.google.com/rss/articles/CBMivgFBVV95cUxNV3Y3UGlwejJNYWZsa2VEZFhsRHY5SkhaQldyVjdZUDY3Z01LSHBMT2sxczR3a0hNazNjZDN0M0s3bm1GYWR2cEVidndwZWtFdEJfc0VxcS1lQzJCWWdiN2NxbVJuOUVJZDBrbkZuRXRjTUJpLVNVX0YzMDNBSVh5cEh5VDRwWTNzeW5LczRoY3JBQWRUUl9aZ25JdkJzZTlIbnQ5QW5WTXpmd3B6Z1VIQjJtNm5qcVBFWDhZMExB?oc=5) | No hay entrada confirmada |
-| **MOLI** | $2.475,00 | -3.32% | 23 | [De los alimentos vegetales a los espumantes: las seis adquisiciones de Molinos Río de la Plata ](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUhwYVpId2xCbzRQR2FhT1BZQXYxRjhoaEdYc21SRjNZUFdCbExnWnZmOHpYS21peWVWT3o3T2pRM2FMV2lLOTQ5NGdCdGo0RTZZM1hkNHcyR0RlZU4wbVFrSHowWDFGcmNXUGtITU1DYWV1WE8yOWhUdDRMVFZaRThvRzRiUQ?oc=5) | No hay entrada confirmada |
+| **METR** | $2.449,00 | -4.61% | 37 | [Manzano frena la toma de control de Metrogas por el altísimo pasivo que dejó la explosión de Es](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmlNVkMtSXFScWNmVGVqVlBkTkItVGdFeDJoSEdhbXhORXBrMklWbm5qdUpyTzRPWGhaeFNyYnJxcUM0bDV2U1BNQ1FpTXdfdG9SVGhtemZVb2JvOUdhdFhHMDE1WWhmZV9uWkNsb2pxRGV6UXpwUlpZTDJ0aVN0WG1HeXRRRUtDUFdnWmJIRnJLU1FBR05qNnVYeGt5SW9IaXVEWTdEWkFPUnZKbV94Ni1aWG50RkxVV09XSFNBLXEtUVRDRlBwc3RmMWV6eXdLWHNzREh1Zw?oc=5) | No hay entrada confirmada |
+| **MOLI** | $2.460,00 | -3.90% | 23 | [De los alimentos vegetales a los espumantes: las seis adquisiciones de Molinos Río de la Plata ](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUhwYVpId2xCbzRQR2FhT1BZQXYxRjhoaEdYc21SRjNZUFdCbExnWnZmOHpYS21peWVWT3o3T2pRM2FMV2lLOTQ5NGdCdGo0RTZZM1hkNHcyR0RlZU4wbVFrSHowWDFGcmNXUGtITU1DYWV1WE8yOWhUdDRMVFZaRThvRzRiUQ?oc=5) | No hay entrada confirmada |
+| **TRAN** | $3.040,00 | -9.59% | 23 | [Una falla en Transener provocó cortes de luz y apagones masivos en cinco provincias del norte a](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdDc1ank3Vl8ybTlEZm1ucklJNmptZE1rd0tLeElqMTk1aUhBQWVCVE95RjA1SXhSd3NkcU56anktQTBXMW5JLTNGSU5lTVlGeEV6Tjh0M09mZE9xYkR4dFVSQVFGZ2c5c0VwcE1xYlduR3d3NjNHVFZOeUU4V2NISGJsXzVuTGJNUVdGeGRlREd2bUZtVXhIcUJrWlNDSUU3ODIyTTNnNzdPUE1XNnNQS3dpNUpYR2Flb0I0dFRUbzJLTzZaeUHSAc4BQVVfeXFMUG1jQjZtM0lITUlhRVlvcjdvZ2llWFJIbUthUWZJTm9NZTlxclY1b1dCMHk1R0NrRWhROTJnb1o3ZzBiMS0yLXc5R3hfM01zdU84ck5YanFEZi1aNXZwbXZITkxzVVdieGdvbHQ4YW1qbGtZa2w5TXh4SlFQV0ptNVZZR1JkaFQtTFpFR1lRS3lqak5NeXAxTTRHNF9hYkFUbGpXbmg1UDRac25LZWpDRVVKam0xTXpaMldzdFNOa1V4M2pyZFhJVzF6Q3ZBNWc?oc=5) | No hay entrada confirmada |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
