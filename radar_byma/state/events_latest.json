@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-23T16:38:18.601845-03:00",
+  "revisado_en": "2026-12-23T21:30:01.432065-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -51,17 +51,17 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 214,
-  "hechos_cnv_coincidentes": 35,
+  "total_hechos_cnv": 228,
+  "hechos_cnv_coincidentes": 40,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 37,
+  "noticias_con_nombre_coincidente": 35,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
-      "documentos_cnv": 8,
-      "titulares": 4,
+      "documentos_cnv": 10,
+      "titulares": 3,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -72,8 +72,8 @@
     },
     {
       "ticker": "BYMA",
-      "documentos_cnv": 10,
-      "titulares": 2,
+      "documentos_cnv": 12,
+      "titulares": 3,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -131,15 +131,6 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "TGSU2",
-      "documentos_cnv": 1,
-      "titulares": 2,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 42,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
       "ticker": "TRAN",
       "documentos_cnv": 0,
       "titulares": 7,
@@ -149,6 +140,15 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
+      "ticker": "CEPU",
+      "documentos_cnv": 1,
+      "titulares": 1,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 36,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
       "ticker": "CVH",
       "documentos_cnv": 1,
       "titulares": 1,
@@ -156,6 +156,15 @@
       "temas": [
         "dividendos"
       ],
+      "prioridad_lectura": 36,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "TGSU2",
+      "documentos_cnv": 1,
+      "titulares": 1,
+      "social_no_verificado": 0,
+      "temas": [],
       "prioridad_lectura": 36,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
@@ -202,15 +211,6 @@
     },
     {
       "ticker": "EDN",
-      "documentos_cnv": 0,
-      "titulares": 3,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 18,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
-      "ticker": "FERR",
       "documentos_cnv": 0,
       "titulares": 2,
       "social_no_verificado": 0,
