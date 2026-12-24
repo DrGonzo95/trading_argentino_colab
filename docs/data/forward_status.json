@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T16:29:47.279112-03:00",
+  "generated_at": "2026-12-24T20:45:33.874892-03:00",
   "kind": "FORWARD_LEDGER_ONLY",
   "strategy_state": "EXPERIMENTAL_NOT_PROVEN",
   "from_exclusive": "2026-10-30",
-  "last_processed_session": "2026-12-22",
+  "last_processed_session": "2026-12-23",
   "portfolio_tracking": {
     "50000": {
       "closed_or_recorded_orders": 1,

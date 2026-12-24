@@ -2,9 +2,9 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 24/12/2026 16:29 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 24/12/2026 20:45 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1919 especies, incluidos 89 acciones y 981 CEDEARs.
+**Universo:** 1917 especies, incluidos 89 acciones y 981 CEDEARs.
 
 **Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 1.
 
