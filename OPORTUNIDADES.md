@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 23/12/2026 23:25 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 24/12/2026 16:29 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1918 especies, incluidos 89 acciones y 981 CEDEARs.
+**Universo:** 1919 especies, incluidos 89 acciones y 981 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 3. **Indicadores técnicos validados:** 1.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 1.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -18,9 +18,7 @@
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| **METR** | $2.367,00 | -3.26% | 37 | [Manzano frena la toma de control de Metrogas por el altísimo pasivo que dejó la explosión de Es](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmlNVkMtSXFScWNmVGVqVlBkTkItVGdFeDJoSEdhbXhORXBrMklWbm5qdUpyTzRPWGhaeFNyYnJxcUM0bDV2U1BNQ1FpTXdfdG9SVGhtemZVb2JvOUdhdFhHMDE1WWhmZV9uWkNsb2pxRGV6UXpwUlpZTDJ0aVN0WG1HeXRRRUtDUFdnWmJIRnJLU1FBR05qNnVYeGt5SW9IaXVEWTdEWkFPUnZKbV94Ni1aWG50RkxVV09XSFNBLXEtUVRDRlBwc3RmMWV6eXdLWHNzREh1Zw?oc=5) | No hay entrada confirmada |
-| **BBAR** | $5.945,00 | -3.25% | 29 | [Las acciones de Banco BBVA Argentina cayeron 2,69% en la plaza bursátil - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JQzdTMEdUOXRzTlREajhOd0xZV045UUU5OElmY0RjZGtjTFJFMVktOUxTNlRmUWg5NGU5LUZCN3pPR2E0ZTY4LXBvMlhNYmVESENWTy1zV2c0RXh5b3JGNDlR?oc=5) | No hay entrada confirmada |
-| **SUPV** | $1.990,00 | -3.11% | 29 | [UBS mantiene a Grupo Supervielle en «neutral» y recorta su precio objetivo de $8.50 a $6.30 - T](https://news.google.com/rss/articles/CBMibEFVX3lxTE5jV21rVkl6aTNOLUctRURCcmlIT3pLdXlIY2k4YlF0SjNMVE5ocnYtVHlkLU90bVJOdXIwUzFKaUo5dDUtVnY5QkNhNnJBbWloVGR5RGI3d0tiZDNuUVFiUjd6c0hSeVEyb1RFZA?oc=5) | No hay entrada confirmada |
+| — | — | — | — | Sin señales que cumplan la clasificación | — |
 
 La coincidencia entre una caída y una noticia no demuestra relación causal ni implica que habrá rebote.
 
