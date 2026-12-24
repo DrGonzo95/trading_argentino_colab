@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-23T21:30:01.432065-03:00",
+  "revisado_en": "2026-12-24T16:34:40.357553-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -51,15 +51,27 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 228,
-  "hechos_cnv_coincidentes": 40,
+  "total_hechos_cnv": 222,
+  "hechos_cnv_coincidentes": 31,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 35,
+  "noticias_con_nombre_coincidente": 54,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
+      "documentos_cnv": 10,
+      "titulares": 1,
+      "social_no_verificado": 0,
+      "temas": [
+        "adquisicion",
+        "recompra"
+      ],
+      "prioridad_lectura": 100,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "BYMA",
       "documentos_cnv": 10,
       "titulares": 3,
       "social_no_verificado": 0,
@@ -71,20 +83,8 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "BYMA",
-      "documentos_cnv": 12,
-      "titulares": 3,
-      "social_no_verificado": 0,
-      "temas": [
-        "adquisicion",
-        "recompra"
-      ],
-      "prioridad_lectura": 100,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
       "ticker": "CTIO",
-      "documentos_cnv": 5,
+      "documentos_cnv": 3,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [
@@ -92,69 +92,67 @@
         "produccion",
         "recompra"
       ],
-      "prioridad_lectura": 100,
+      "prioridad_lectura": 90,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
       "ticker": "IRSA",
-      "documentos_cnv": 4,
+      "documentos_cnv": 3,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [
         "recompra"
       ],
-      "prioridad_lectura": 100,
+      "prioridad_lectura": 90,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "CRES",
-      "documentos_cnv": 2,
-      "titulares": 1,
+      "ticker": "METR",
+      "documentos_cnv": 1,
+      "titulares": 6,
       "social_no_verificado": 0,
-      "temas": [
-        "financiamiento",
-        "recompra",
-        "resultados_balance"
-      ],
+      "temas": [],
       "prioridad_lectura": 66,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "CGPA2",
-      "documentos_cnv": 2,
-      "titulares": 0,
+      "ticker": "PAMP",
+      "documentos_cnv": 0,
+      "titulares": 11,
       "social_no_verificado": 0,
       "temas": [
-        "produccion"
+        "financiamiento"
       ],
-      "prioridad_lectura": 60,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+      "prioridad_lectura": 66,
+      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "TRAN",
       "documentos_cnv": 0,
-      "titulares": 7,
+      "titulares": 9,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 42,
+      "prioridad_lectura": 54,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "CEPU",
-      "documentos_cnv": 1,
-      "titulares": 1,
+      "ticker": "LEDE",
+      "documentos_cnv": 0,
+      "titulares": 6,
       "social_no_verificado": 0,
-      "temas": [],
+      "temas": [
+        "resultados_balance"
+      ],
       "prioridad_lectura": 36,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "CVH",
+      "ticker": "LOMA",
       "documentos_cnv": 1,
       "titulares": 1,
       "social_no_verificado": 0,
       "temas": [
-        "dividendos"
+        "recompra"
       ],
       "prioridad_lectura": 36,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
@@ -178,22 +176,23 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "LOMA",
-      "documentos_cnv": 1,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [
-        "recompra"
-      ],
-      "prioridad_lectura": 30,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "METR",
+      "ticker": "CEPU",
       "documentos_cnv": 1,
       "titulares": 0,
       "social_no_verificado": 0,
       "temas": [],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "CRES",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "financiamiento",
+        "recompra"
+      ],
       "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
@@ -210,7 +209,7 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "EDN",
+      "ticker": "MIRG",
       "documentos_cnv": 0,
       "titulares": 2,
       "social_no_verificado": 0,
