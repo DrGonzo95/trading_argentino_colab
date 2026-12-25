@@ -16576,6 +16576,68 @@
       "first_seen": "2026-12-24T16:34:54.954130-03:00",
       "asof_usable": "2026-12-24T16:34:54.954130-03:00",
       "no_es_recomendacion": true
+    },
+    "43a0bbc54a1fe0f77cd65573e5aa08cf3544850de4f098b7d98291522418c5a1": {
+      "ticker": "IRSA",
+      "published": "2026-12-22T09:57:51-03:00",
+      "title": "Capitalización bursátil de IRSA Inversiones y Representaciones SA: BCBA:IRSAD - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xUHR2aENiWl9hUFhQbXdGaDhabjRJSGVodTJZR2QyTEM1SklLeU5NMGtCY0x3MzlBOEdaaEQ5XzdwTGlKVVJneHNaM095VXAyaFp6a095LUZtQUpKTWtYSDFFR1lNblpvc2R1MEVBT2RkaF8wOHFv?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-24T21:21:51.484631-03:00",
+      "asof_usable": "2026-12-24T21:21:51.484631-03:00",
+      "no_es_recomendacion": true
+    },
+    "c2593b5441ada26c1bed12d7451322b25ee4135b4601c7c46c46609a38f98d64": {
+      "ticker": "LEDE",
+      "published": "2026-12-24T18:25:26-03:00",
+      "title": "Ledesma embiste contra Galán, pero sigue sin responder por el caso de su presunto hijastro - https://elaconquija.com/",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmlQb0pKZGlwWVdGNllxbkt4T2JxTnNsNHczZGxfSmJLNjk2SmJPVXJzZEFNMGlyM0dNTnNwcXZmUGl0OExYMFAxMVE1WnZNa2RwZnB1N0JQN1Jud3VocVVDMHM0S0VocDVJNlliRUlnV0ZGYkJGd0w0OElsRFZfcFpNUFNWV2N0QklOS1pEaVRYNFdQZzRQcC15Ni1CbUh6X21yNlRNSXR1cjVaWGVOTVBSaTJNOGlqbm93UXdTNkd2d2V3elhuVWdyOA?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-24T21:21:51.484631-03:00",
+      "asof_usable": "2026-12-24T21:21:51.484631-03:00",
+      "no_es_recomendacion": true
+    },
+    "6314b2f6ab76d8b06daa30368551324e1721013dfd778b73d650254c601a74fd": {
+      "ticker": "METR",
+      "published": "2026-12-24T19:02:32-03:00",
+      "title": "Explosión en Metrogas: deuda de $63.979M y control suspendido - Mundo Empresarial AR",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmMtNUdBOGZ1SEhoU0l6OVhpTXVvZHkxVjZsSzJrWFotWmRJX2ZzNmY3VlR1d09uYnN0bXpDeTdUZzIzX1ozcm9sSTFYcWQ5WkZlRGlrMDRzV2xfVkM5dlVGdUZhYWN0b053SWtkSGFYSDl1cjNORXpNYXFNV1YyVU1VNFVJdkdEN25aTkxWVUVCZw?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[\"financiamiento\"]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": -0.15,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [
+        "deuda"
+      ],
+      "first_seen": "2026-12-24T21:21:51.484631-03:00",
+      "asof_usable": "2026-12-24T21:21:51.484631-03:00",
+      "no_es_recomendacion": true
+    },
+    "ee04b375a7c3e13338870622ceb51812024cfa716113b2462a66148fb08c9eab": {
+      "ticker": "BOLT",
+      "published": "2026-12-18T01:54:14-03:00",
+      "title": "Croz Tax & Legal asesoró a Antonio Eduardo Tabanelli en la oferta pública de adquisición voluntaria y de canje de acciones de Boldt - Abogados.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOb3pMSUNXQlA4NGdYUDc4MlFzYjI2SnRFajhfVE5GelFsWEczdUdFc29MbGVyWGU0b1poM2dqSFhDemNzQWxTUkdmUXhKd0ppVEpDLU5QSXJxN3hCaFpWVVhKRWllN1NRTUFDT19IVmtKZkJvVEZOOHVqNmMwbERaelZqamkzMHF6S0ptMWF2VXlJSVVhczZ1SjdleXhkLWYzX1FaZHdsSlNoeDlYOGFYajVtUFdtTGVRdXdFczJZSENoU2hBUUE1MmNXN2tUXzJKT25LN2FQVEFOWG1kWWljZGF2TTFYR05EQUtpZEdsaEthSk1DNUNsQlJXcW5xUQ?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[\"adquisicion\"]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-24T21:21:51.484631-03:00",
+      "asof_usable": "2026-12-24T21:21:51.484631-03:00",
+      "no_es_recomendacion": true
     }
   }
 }

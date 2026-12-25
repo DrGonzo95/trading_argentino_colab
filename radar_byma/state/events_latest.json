@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-24T16:34:40.357553-03:00",
+  "revisado_en": "2026-12-24T21:21:37.552439-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -51,10 +51,10 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 222,
+  "total_hechos_cnv": 224,
   "hechos_cnv_coincidentes": 31,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 54,
+  "noticias_con_nombre_coincidente": 56,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
@@ -83,6 +83,17 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
+      "ticker": "IRSA",
+      "documentos_cnv": 3,
+      "titulares": 1,
+      "social_no_verificado": 0,
+      "temas": [
+        "recompra"
+      ],
+      "prioridad_lectura": 96,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
       "ticker": "CTIO",
       "documentos_cnv": 3,
       "titulares": 0,
@@ -96,23 +107,14 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "IRSA",
-      "documentos_cnv": 3,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [
-        "recompra"
-      ],
-      "prioridad_lectura": 90,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
       "ticker": "METR",
       "documentos_cnv": 1,
-      "titulares": 6,
+      "titulares": 7,
       "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 66,
+      "temas": [
+        "financiamiento"
+      ],
+      "prioridad_lectura": 72,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
@@ -129,21 +131,21 @@
     {
       "ticker": "TRAN",
       "documentos_cnv": 0,
-      "titulares": 9,
+      "titulares": 8,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 54,
+      "prioridad_lectura": 48,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "LEDE",
       "documentos_cnv": 0,
-      "titulares": 6,
+      "titulares": 7,
       "social_no_verificado": 0,
       "temas": [
         "resultados_balance"
       ],
-      "prioridad_lectura": 36,
+      "prioridad_lectura": 42,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
