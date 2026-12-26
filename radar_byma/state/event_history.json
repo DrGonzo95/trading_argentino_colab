@@ -16728,6 +16728,21 @@
       "first_seen": "2026-12-25T16:22:26.603430-03:00",
       "asof_usable": "2026-12-25T16:22:26.603430-03:00",
       "no_es_recomendacion": true
+    },
+    "7008c16951f2481f2e786778c778a63c8a9f46c8cd6b898740e24ca88b2fa754": {
+      "ticker": "PAMP",
+      "published": "2026-12-19T21:22:31-03:00",
+      "title": "Crisis en Pampa Energía: Se Estancan las Negociaciones con Trabajadores de Zárate - Radio El Condor",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUxzd1RvRUdoWjdsNENYNEJ3azJvcU5tRHM1RzJubUtTbFJNaWxiYXZTNjRzRlZsYjJ3LW1zTkJ1SFdqMG05QmwzaERjSnBaYTljNVNIM3o2dWQ1djlTVmpweE1VdnJuN2ZpcGtuUnV1RFFtNTFTZC04ejN5YXRiOTlfS3RxN3Fwd0pGaDdObllzSTNrTzc4cjFpOFdMN1JwdnhydnU4dFF4T3VIZGpfWll3?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-25T21:13:04.772517-03:00",
+      "asof_usable": "2026-12-25T21:13:04.772517-03:00",
+      "no_es_recomendacion": true
     }
   }
 }

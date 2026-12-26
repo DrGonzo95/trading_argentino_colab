@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-25T16:22:12.754347-03:00",
+  "revisado_en": "2026-12-25T21:12:50.586743-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -51,7 +51,7 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 217,
+  "total_hechos_cnv": 214,
   "hechos_cnv_coincidentes": 31,
   "consultas_noticias": 32,
   "noticias_con_nombre_coincidente": 35,
