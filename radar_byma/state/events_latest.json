@@ -1,13 +1,11 @@
 {
-  "revisado_en": "2026-12-29T22:55:59.080068-03:00",
+  "revisado_en": "2026-12-30T17:18:39.964264-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {
-    "rss_BPAT": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22BANCO+PATAGONIA"
-  },
+  "errores": {},
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -53,17 +51,17 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 185,
-  "hechos_cnv_coincidentes": 24,
+  "total_hechos_cnv": 174,
+  "hechos_cnv_coincidentes": 23,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 22,
+  "noticias_con_nombre_coincidente": 31,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
-      "documentos_cnv": 8,
-      "titulares": 2,
+      "documentos_cnv": 6,
+      "titulares": 1,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -74,7 +72,7 @@
     },
     {
       "ticker": "BYMA",
-      "documentos_cnv": 6,
+      "documentos_cnv": 4,
       "titulares": 3,
       "social_no_verificado": 0,
       "temas": [
@@ -82,6 +80,29 @@
         "recompra"
       ],
       "prioridad_lectura": 100,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "IRSA",
+      "documentos_cnv": 4,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "recompra"
+      ],
+      "prioridad_lectura": 100,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "PAMP",
+      "documentos_cnv": 2,
+      "titulares": 6,
+      "social_no_verificado": 0,
+      "temas": [
+        "adquisicion",
+        "financiamiento"
+      ],
+      "prioridad_lectura": 96,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
@@ -98,48 +119,38 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "IRSA",
-      "documentos_cnv": 3,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [
-        "recompra"
-      ],
-      "prioridad_lectura": 90,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "PAMP",
-      "documentos_cnv": 2,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [
-        "adquisicion"
-      ],
-      "prioridad_lectura": 60,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
       "ticker": "ALUA",
       "documentos_cnv": 1,
-      "titulares": 4,
+      "titulares": 6,
       "social_no_verificado": 0,
       "temas": [
         "dividendos"
       ],
-      "prioridad_lectura": 54,
+      "prioridad_lectura": 66,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "LEDE",
+      "ticker": "TRAN",
       "documentos_cnv": 0,
-      "titulares": 6,
+      "titulares": 11,
       "social_no_verificado": 0,
       "temas": [
-        "resultados_balance"
+        "dividendos",
+        "produccion"
       ],
-      "prioridad_lectura": 36,
+      "prioridad_lectura": 66,
       "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "CELU",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "riesgo"
+      ],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
       "ticker": "INVJ",
@@ -151,13 +162,15 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "METR",
-      "documentos_cnv": 0,
-      "titulares": 2,
+      "ticker": "MOLI",
+      "documentos_cnv": 1,
+      "titulares": 0,
       "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 12,
-      "estado": "INVESTIGAR_NOTICIAS"
+      "temas": [
+        "adquisicion"
+      ],
+      "prioridad_lectura": 30,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
       "ticker": "BBAR",
@@ -169,7 +182,7 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "CEPU",
+      "ticker": "SUPV",
       "documentos_cnv": 0,
       "titulares": 1,
       "social_no_verificado": 0,
@@ -178,7 +191,7 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "EDN",
+      "ticker": "TECO2",
       "documentos_cnv": 0,
       "titulares": 1,
       "social_no_verificado": 0,
@@ -187,16 +200,7 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "LOMA",
-      "documentos_cnv": 0,
-      "titulares": 1,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 6,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
-      "ticker": "MIRG",
+      "ticker": "TXAR",
       "documentos_cnv": 0,
       "titulares": 1,
       "social_no_verificado": 0,
