@@ -17216,6 +17216,66 @@
       "first_seen": "2026-12-29T17:51:37.693493-03:00",
       "asof_usable": "2026-12-29T17:51:37.693493-03:00",
       "no_es_recomendacion": true
+    },
+    "6e70f92016598ed310a5b98ee18fd9b51b29a36fe1a2c40c93f60de8ae541308": {
+      "ticker": "BMA",
+      "published": "2026-12-29T18:35:00-03:00",
+      "title": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B47FF624-F617-408A-B700-0920E8C60AD3",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-29T22:56:12.977000-03:00",
+      "asof_usable": "2026-12-29T22:56:12.977000-03:00",
+      "no_es_recomendacion": true
+    },
+    "9ef471722b1b1b1b03dfa6db02c42d78036b904ebf3657fdc46cf78b27abff4c": {
+      "ticker": "BYMA",
+      "published": "2026-12-29T18:32:00-03:00",
+      "title": "OTRA INFORMACIÓN DEL ADMINSITRADO - BYMA INFORMA LA ADQUISICION DE ACCIONES PROPIAS",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/B9F69CD3-8BD5-446E-8C93-C525601693BF",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-29T22:56:12.977000-03:00",
+      "asof_usable": "2026-12-29T22:56:12.977000-03:00",
+      "no_es_recomendacion": true
+    },
+    "d237fb003f83574583960a2cb2f1ba03d8d066477d14724b06f8ddeee1a1a283": {
+      "ticker": "PAMP",
+      "published": "2026-12-29T18:28:00-03:00",
+      "title": "INFORMACIÓN COMERCIAL - ADQUISICIÓN PARTICIPACIONES CTGB, TSM, TMB - CIERRE DE TRANSACCIONES",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/3244FB8E-897E-4CB7-AFD4-403FD9EE6C47",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-29T22:56:12.977000-03:00",
+      "asof_usable": "2026-12-29T22:56:12.977000-03:00",
+      "no_es_recomendacion": true
+    },
+    "ded7d6f38059ee8b24af10bb4a3c83d7d6f051e3082928e0ddff59864365baa5": {
+      "ticker": "INVJ",
+      "published": "2026-12-29T18:07:00-03:00",
+      "title": "INFORMACIÓN SOCIETARIA - CONVOCATORIA A ASAMBLEA GENERAL ORDINARIA Y EXTRAORDINARIA 29/01/2027",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/EF98C092-C946-4D74-9C94-8BD671886CFC",
+      "source": "CNV_OFICIAL",
+      "topic": "[]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-29T22:56:12.977000-03:00",
+      "asof_usable": "2026-12-29T22:56:12.977000-03:00",
+      "no_es_recomendacion": true
     }
   }
 }
