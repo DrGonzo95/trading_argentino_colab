@@ -17552,6 +17552,66 @@
       "first_seen": "2026-12-30T17:18:54.687014-03:00",
       "asof_usable": "2026-12-30T17:18:54.687014-03:00",
       "no_es_recomendacion": true
+    },
+    "65a8a49b8fd77e9c812479bc3389899126ec1c66fa11132372ec785d82432976": {
+      "ticker": "EDN",
+      "published": "2026-12-30T19:50:00-03:00",
+      "title": "OTRA INFORMACIÓN DEL ADMINSITRADO - SE ANUNCIA APROBACIÓN DE TRANSACCIÓN POR PARTE DE ENREGE",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/C1FCE150-5F73-4BE1-A958-767CF9FB1EBC",
+      "source": "CNV_OFICIAL",
+      "topic": "[]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-30T22:13:39.230142-03:00",
+      "asof_usable": "2026-12-30T22:13:39.230142-03:00",
+      "no_es_recomendacion": true
+    },
+    "ce82f201d51452e2201f44f08a31b6f05bf0c86f557784c6049758eb48def6d6": {
+      "ticker": "BMA",
+      "published": "2026-12-30T18:22:00-03:00",
+      "title": "INFORMACIÓN SOCIETARIA - ADQUISICION DE ACCIONES PROPIAS EN LOS TERMINOS DEL ARTICULO 64 DE LA LEY DE MERCADO DE CAPITALES Y DE LAS NORMAS DE CNV",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/C492B66B-43DA-4C28-8174-AF29C52DAE22",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-30T22:13:39.230142-03:00",
+      "asof_usable": "2026-12-30T22:13:39.230142-03:00",
+      "no_es_recomendacion": true
+    },
+    "4f390ba882bf0420a9b57d92e153a0bbd8fa605042ebc5f2cf7989833de8b7eb": {
+      "ticker": "TGSU2",
+      "published": "2026-12-30T18:01:00-03:00",
+      "title": "INFORMACIÓN SOCIETARIA - PROYECTO INTEGRAL NGLS. FINANCIAMIENTO DE MIDSTREAM DE GAS DEL SUR S.A. Y OTORGAMIENTO DE GARANTÍAS.",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/270C2239-00D0-472C-8B38-B0AF7696C8D4",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"financiamiento\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-30T22:13:39.230142-03:00",
+      "asof_usable": "2026-12-30T22:13:39.230142-03:00",
+      "no_es_recomendacion": true
+    },
+    "d643042dea82249c47c891ea02cd50eb800109f1b6bcb9b69d6fd44c0b1ae5ee": {
+      "ticker": "CTIO",
+      "published": "2026-12-30T17:26:00-03:00",
+      "title": "INFORMACIÓN FINANCIERA - CTIO - HECHO RELEVANTE ADQUISICIÓN DE ACCIONES PROPIAS (30-12-2026) 1",
+      "url": "https://aif2.cnv.gov.ar/Presentations/publicview/4E1FB7CB-67B8-4322-B656-A4F3C7D4FA63",
+      "source": "CNV_OFICIAL",
+      "topic": "[\"recompra\", \"adquisicion\"]",
+      "confidence": "documental",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2026-12-30T22:13:39.230142-03:00",
+      "asof_usable": "2026-12-30T22:13:39.230142-03:00",
+      "no_es_recomendacion": true
     }
   }
 }
