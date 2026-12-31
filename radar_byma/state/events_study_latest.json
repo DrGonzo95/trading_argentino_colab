@@ -1,14 +1,14 @@
 {
-  "analizado": "2026-12-30T22:13:39.230142-03:00",
-  "events_stored": 1157,
-  "newly_observed": 4,
-  "ticker_prices_available": 28,
+  "analizado": "2026-12-31T17:36:20.798638-03:00",
+  "events_stored": 1199,
+  "newly_observed": 42,
+  "ticker_prices_available": 29,
   "lexicon_quality": "LOW, audit headlines manually; NOT a trained or validated sentiment model",
   "study": {
     "status": "INSUFFICIENT_POINT_IN_TIME_HISTORY",
     "params_locked": "next trading day open to fifth later trading session close; fixed lexicon; fees+slip 0.7655% each side",
-    "eligible_independent_events": 0,
-    "distinct_tickers": 0,
+    "eligible_independent_events": 1,
+    "distinct_tickers": 1,
     "span_days": 0,
     "minimums": {
       "events": 30,

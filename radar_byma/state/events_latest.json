@@ -1,44 +1,11 @@
 {
-  "revisado_en": "2026-12-30T22:09:33.824274-03:00",
+  "revisado_en": "2026-12-31T17:36:07.161948-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {
-    "rss_PAMP": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22PAMPA+ENERGIA",
-    "rss_POLL": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22POLLEDO%22+%2",
-    "rss_RICH": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LABORATORIOS+",
-    "rss_RIGO": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RIGOLLEAU%22+%2",
-    "rss_SAMI": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SOCIEDAD+ANON",
-    "rss_SEMI": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SEMINO%22+%28",
-    "rss_SUPV": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22GRUPO+SUPERVI",
-    "rss_TECO2": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22TELECOM+ARGEN",
-    "rss_TGNO4": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22TRANSPORTADOR",
-    "rss_TGSU2": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22TRANSPORTADOR",
-    "rss_TRAN": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22TRANSENER%22+",
-    "rss_TXAR": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22TERNIUM+ARGEN",
-    "rss_VALO": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22GRUPO+FINANCI",
-    "rss_YPFD": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22YPF+S.A.%22+%",
-    "rss_AGRO": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AGROMETAL%22+",
-    "rss_ALUA": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22ALUAR%22+%28a",
-    "rss_AUSO": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AUTOPISTAS+DE",
-    "rss_BBAR": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22BBVA+ARGENTIN",
-    "rss_BHIP": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22BANCO+HIPOTEC",
-    "rss_BMA": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22BANCO+MACRO%2",
-    "rss_BOLT": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22BOLDT%22+%28a",
-    "rss_BPAT": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22BANCO+PATAGON",
-    "rss_BYMA": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22BOLSAS+Y+MERC",
-    "rss_CAPX": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CAPEX+S.A.%22",
-    "rss_CARC": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CARBOCLOR%22+",
-    "rss_CELU": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CELULOSA+ARGE",
-    "rss_CEPU": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CENTRAL+PUERT",
-    "rss_CGPA2": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CAMUZZI+GAS+P",
-    "rss_COME": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SOCIEDAD+COME",
-    "rss_CRES": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CRESUD%22+%28",
-    "rss_CTIO": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CONSULTATIO%2",
-    "rss_CVH": "HTTPError:503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22CABLEVISION+H"
-  },
+  "errores": {},
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -87,7 +54,7 @@
   "total_hechos_cnv": 185,
   "hechos_cnv_coincidentes": 28,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 0,
+  "noticias_con_nombre_coincidente": 66,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
@@ -129,6 +96,15 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
+      "ticker": "EDN",
+      "documentos_cnv": 1,
+      "titulares": 14,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 100,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
       "ticker": "IRSA",
       "documentos_cnv": 4,
       "titulares": 0,
@@ -142,24 +118,57 @@
     {
       "ticker": "PAMP",
       "documentos_cnv": 2,
-      "titulares": 0,
+      "titulares": 8,
       "social_no_verificado": 0,
       "temas": [
-        "adquisicion"
+        "adquisicion",
+        "financiamiento"
+      ],
+      "prioridad_lectura": 100,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "METR",
+      "documentos_cnv": 0,
+      "titulares": 15,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 90,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
+      "ticker": "TRAN",
+      "documentos_cnv": 0,
+      "titulares": 10,
+      "social_no_verificado": 0,
+      "temas": [
+        "dividendos",
+        "produccion"
       ],
       "prioridad_lectura": 60,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "ALUA",
       "documentos_cnv": 1,
-      "titulares": 0,
+      "titulares": 4,
       "social_no_verificado": 0,
       "temas": [
         "dividendos"
       ],
-      "prioridad_lectura": 30,
+      "prioridad_lectura": 54,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "LEDE",
+      "documentos_cnv": 0,
+      "titulares": 8,
+      "social_no_verificado": 0,
+      "temas": [
+        "resultados_balance"
+      ],
+      "prioridad_lectura": 48,
+      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "CELU",
@@ -169,15 +178,6 @@
       "temas": [
         "riesgo"
       ],
-      "prioridad_lectura": 30,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "EDN",
-      "documentos_cnv": 1,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [],
       "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
@@ -213,40 +213,13 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
-      "ticker": "A3",
+      "ticker": "LOMA",
       "documentos_cnv": 0,
-      "titulares": 0,
+      "titulares": 2,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 0,
-      "estado": "SIN_EVENTOS_VERIFICADOS_EN_ESTE_BARRIDO"
-    },
-    {
-      "ticker": "AGRO",
-      "documentos_cnv": 0,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 0,
-      "estado": "SIN_EVENTOS_VERIFICADOS_EN_ESTE_BARRIDO"
-    },
-    {
-      "ticker": "ALUAD",
-      "documentos_cnv": 0,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 0,
-      "estado": "SIN_EVENTOS_VERIFICADOS_EN_ESTE_BARRIDO"
-    },
-    {
-      "ticker": "AUSO",
-      "documentos_cnv": 0,
-      "titulares": 0,
-      "social_no_verificado": 0,
-      "temas": [],
-      "prioridad_lectura": 0,
-      "estado": "SIN_EVENTOS_VERIFICADOS_EN_ESTE_BARRIDO"
+      "prioridad_lectura": 12,
+      "estado": "INVESTIGAR_NOTICIAS"
     }
   ],
   "restricciones": [
