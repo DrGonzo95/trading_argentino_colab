@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:28:57.208570-03:00",
+  "generated_at": "2026-12-31T17:30:02.559637-03:00",
   "method": "RSI14 crosses above 35, closing price above EMA200. Signal at close. Next session OPEN, ATR14 stop 1.2x / target 3.5x, max hold 14 sessions.",
   "basis": "Unadjusted public daily candles from locally cached IOL BCBA; not independently matched to official settlement, adjustments, bid/ask or corporate actions.",
   "version": "frozen-rsi35-v1",
@@ -11,8 +11,8 @@
     "capital_exposure_not_modeled": true,
     "spread_not_observed": true
   },
-  "history_sources": 28,
-  "valid_symbols": 22,
+  "history_sources": 29,
+  "valid_symbols": 23,
   "symbols": {
     "ADBE": 500,
     "AGRO": 500,
@@ -23,6 +23,7 @@
     "CEPU": 500,
     "CRM": 500,
     "GLOB": 500,
+    "IBIT": 500,
     "MSTR": 500,
     "NIO": 500,
     "PBR": 500,
@@ -45,24 +46,24 @@
     "SUPV": "salto diario >35%, revisar ajuste corporativo",
     "URA": "menos de 400 ruedas o datos incompletos"
   },
-  "split_date": "2026-02-05",
+  "split_date": "2026-02-10",
   "train": {
-    "trades": 4,
+    "trades": 5,
     "win_rate_pct": 0.0,
-    "mean_net_pct": -7.661,
-    "median_net_pct": -8.221,
+    "mean_net_pct": -7.935,
+    "median_net_pct": -8.801,
     "profit_factor": 0.0,
-    "max_drawdown_pct": -27.36,
-    "hypothetical_sequential_return_pct": -27.36
+    "max_drawdown_pct": -33.92,
+    "hypothetical_sequential_return_pct": -33.92
   },
   "test": {
-    "trades": 11,
-    "win_rate_pct": 18.18,
-    "mean_net_pct": -6.999,
-    "median_net_pct": -9.033,
-    "profit_factor": 0.04,
-    "max_drawdown_pct": -55.51,
-    "hypothetical_sequential_return_pct": -55.51
+    "trades": 10,
+    "win_rate_pct": 20.0,
+    "mean_net_pct": -6.796,
+    "median_net_pct": -8.396,
+    "profit_factor": 0.045,
+    "max_drawdown_pct": -51.09,
+    "hypothetical_sequential_return_pct": -51.09
   },
   "sample_ok": false,
   "status": "EXPLORATORY_NOT_PROVEN",
@@ -76,16 +77,6 @@
     "Resultados por operación, no rendimiento de cartera diversificada"
   ],
   "test_trades_recent": [
-    {
-      "symbol": "BHIP",
-      "signal_date": "2026-02-06",
-      "entry_date": "2026-02-09",
-      "exit_date": "2026-02-18",
-      "entry": 480.48,
-      "exit": 443.3772,
-      "return_pct": -9.03318,
-      "exit_reason": "stop"
-    },
     {
       "symbol": "BBAR",
       "signal_date": "2026-02-19",

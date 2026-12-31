@@ -2,11 +2,11 @@
 
 > **Datos públicos DEMORADOS, nunca en vivo.** Los precios no son ofertas ejecutables ni se garantiza rentabilidad.
 
-**Última descarga:** 30/12/2026 23:28 (Argentina); hora real de negociación desconocida.
+**Última descarga:** 31/12/2026 17:29 (Argentina); hora real de negociación desconocida.
 
-**Universo:** 1931 especies, incluidos 89 acciones y 985 CEDEARs.
+**Universo:** 1932 especies, incluidos 89 acciones y 986 CEDEARs.
 
-**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 0.
+**Entradas ficticias teóricas:** 0. **Caídas con novedades para investigar:** 0. **Indicadores técnicos validados:** 2.
 
 ## Entradas ficticias con niveles (no ejecutadas)
 
@@ -26,7 +26,7 @@ La coincidencia entre una caída y una noticia no demuestra relación causal ni 
 
 | Símbolo | Precio público* | Var. panel | Prioridad | Fuente/noticia | Entrada / Stop / Objetivo |
 |---|---:|---:|---:|---|---|
-| — | — | — | — | Sin señales que cumplan la clasificación | — |
+| **BOLT** | $69,80 | +1.15% | 31.8 | [Jonas Boldt, candidato a director deportivo del NK Osijek: el futuro de Bessone y los fichajes ](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmZleXZvQkw0bWp3SzJoTkJRZHlTeVRzVklBVTlNMDh1VW90YURDQi1JTTlPaGdYNW5nN2dsQVZ0aTNSREMxSUdJRW1weW81V3dub0FJOS1zSGt5ci03WVZDTlRrU2l6QUNOb21oblpjS3VjVHhZbWp5b09BTEl2NnVSRXoxRjhDa1dEMmIzbWlKSXp6eFAyV2MtOXUxWG1BaDVaTk56UVRXYktqME50M24taDFoSzl1NXc?oc=5) | No hay entrada confirmada |
 
 ## Cómo interpretar el listado
 
