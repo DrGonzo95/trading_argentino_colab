@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-31T17:36:07.161948-03:00",
+  "revisado_en": "2026-12-31T22:56:33.237433-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -51,10 +51,10 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 185,
+  "total_hechos_cnv": 184,
   "hechos_cnv_coincidentes": 28,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 66,
+  "noticias_con_nombre_coincidente": 62,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
@@ -118,7 +118,7 @@
     {
       "ticker": "PAMP",
       "documentos_cnv": 2,
-      "titulares": 8,
+      "titulares": 7,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -137,18 +137,6 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "TRAN",
-      "documentos_cnv": 0,
-      "titulares": 10,
-      "social_no_verificado": 0,
-      "temas": [
-        "dividendos",
-        "produccion"
-      ],
-      "prioridad_lectura": 60,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
       "ticker": "ALUA",
       "documentos_cnv": 1,
       "titulares": 4,
@@ -160,14 +148,26 @@
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
     },
     {
+      "ticker": "TRAN",
+      "documentos_cnv": 0,
+      "titulares": 9,
+      "social_no_verificado": 0,
+      "temas": [
+        "dividendos",
+        "produccion"
+      ],
+      "prioridad_lectura": 54,
+      "estado": "INVESTIGAR_NOTICIAS"
+    },
+    {
       "ticker": "LEDE",
       "documentos_cnv": 0,
-      "titulares": 8,
+      "titulares": 7,
       "social_no_verificado": 0,
       "temas": [
         "resultados_balance"
       ],
-      "prioridad_lectura": 48,
+      "prioridad_lectura": 42,
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
