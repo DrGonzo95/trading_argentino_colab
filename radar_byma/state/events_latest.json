@@ -1,5 +1,5 @@
 {
-  "revisado_en": "2026-12-31T22:56:33.237433-03:00",
+  "revisado_en": "2027-01-01T17:55:10.775855-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
@@ -54,14 +54,14 @@
   "total_hechos_cnv": 184,
   "hechos_cnv_coincidentes": 28,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 62,
+  "noticias_con_nombre_coincidente": 60,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
     {
       "ticker": "BMA",
       "documentos_cnv": 8,
-      "titulares": 0,
+      "titulares": 3,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -73,7 +73,7 @@
     {
       "ticker": "BYMA",
       "documentos_cnv": 4,
-      "titulares": 0,
+      "titulares": 3,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -118,7 +118,7 @@
     {
       "ticker": "PAMP",
       "documentos_cnv": 2,
-      "titulares": 7,
+      "titulares": 8,
       "social_no_verificado": 0,
       "temas": [
         "adquisicion",
@@ -137,29 +137,6 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "ALUA",
-      "documentos_cnv": 1,
-      "titulares": 4,
-      "social_no_verificado": 0,
-      "temas": [
-        "dividendos"
-      ],
-      "prioridad_lectura": 54,
-      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
-    },
-    {
-      "ticker": "TRAN",
-      "documentos_cnv": 0,
-      "titulares": 9,
-      "social_no_verificado": 0,
-      "temas": [
-        "dividendos",
-        "produccion"
-      ],
-      "prioridad_lectura": 54,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
       "ticker": "LEDE",
       "documentos_cnv": 0,
       "titulares": 7,
@@ -173,10 +150,21 @@
     {
       "ticker": "CELU",
       "documentos_cnv": 1,
-      "titulares": 0,
+      "titulares": 1,
       "social_no_verificado": 0,
       "temas": [
         "riesgo"
+      ],
+      "prioridad_lectura": 36,
+      "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "ALUA",
+      "documentos_cnv": 1,
+      "titulares": 0,
+      "social_no_verificado": 0,
+      "temas": [
+        "dividendos"
       ],
       "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
@@ -211,6 +199,15 @@
       ],
       "prioridad_lectura": 30,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "MIRG",
+      "documentos_cnv": 0,
+      "titulares": 3,
+      "social_no_verificado": 0,
+      "temas": [],
+      "prioridad_lectura": 18,
+      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "LOMA",
