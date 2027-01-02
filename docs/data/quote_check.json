@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T17:49:50.116626-03:00",
+  "generated_at": "2027-01-01T22:47:07.366006-03:00",
   "source_name": "Gio Bursatil (independiente de IOL)",
   "source_url": "https://giobursatil.com.ar/cotizaciones/",
   "method": "Comparación de cierre por símbolo y fecha de mercado, NO precio ejecutable",
-  "state": "NO_SAME_DATE_OVERLAP",
-  "asof": "2027-01-01",
+  "state": "UNAVAILABLE",
+  "asof": null,
   "checked": 0,
   "matched": 0,
   "discrepancies": 0,
   "prices": {},
-  "error": null
+  "error": "ValueError: La tabla de cotizaciones líderes no está disponible en el HTML."
 }
