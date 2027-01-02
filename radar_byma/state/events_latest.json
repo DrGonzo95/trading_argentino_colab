@@ -1,11 +1,17 @@
 {
-  "revisado_en": "2027-01-01T17:55:10.775855-03:00",
+  "revisado_en": "2027-01-01T23:01:44.221399-03:00",
   "total_acciones_panel": 89,
   "acciones_mapeadas_a_emisora": 46,
   "fuente_cnv": "https://www.cnv.gov.ar/SitioWeb/HechosRelevantes",
   "completo_balance_cuantitativo": false,
   "anotaciones": [],
-  "errores": {},
+  "errores": {
+    "rss_CAPX": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22CAPEX+S.A.%22+%",
+    "rss_CEPU": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22CENTRAL+PUERTO%",
+    "rss_CGPA2": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22CAMUZZI+GAS+PAM",
+    "rss_COME": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22SOCIEDAD+COMERC",
+    "rss_LOMA": "HTTPError:429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22LOMA+NEGRA%22+%"
+  },
   "acciones_sin_mapeo": [
     "A3",
     "ALUAD",
@@ -51,10 +57,10 @@
     "VALOD",
     "YPFDD"
   ],
-  "total_hechos_cnv": 184,
+  "total_hechos_cnv": 183,
   "hechos_cnv_coincidentes": 28,
   "consultas_noticias": 32,
-  "noticias_con_nombre_coincidente": 60,
+  "noticias_con_nombre_coincidente": 55,
   "estado_redes": "NO_DISPONIBLE:HTTPError:404 Client Error: Not Found for url: https://www.reddit.com/r/merval/new/.rss?limit=50",
   "publicaciones_sociales_mencionando_ticker": 0,
   "top_prioridad_revision": [
@@ -137,17 +143,6 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "LEDE",
-      "documentos_cnv": 0,
-      "titulares": 7,
-      "social_no_verificado": 0,
-      "temas": [
-        "resultados_balance"
-      ],
-      "prioridad_lectura": 42,
-      "estado": "INVESTIGAR_NOTICIAS"
-    },
-    {
       "ticker": "CELU",
       "documentos_cnv": 1,
       "titulares": 1,
@@ -157,6 +152,17 @@
       ],
       "prioridad_lectura": 36,
       "estado": "REVISAR_DOCUMENTOS_PUBLICADOS"
+    },
+    {
+      "ticker": "LEDE",
+      "documentos_cnv": 0,
+      "titulares": 6,
+      "social_no_verificado": 0,
+      "temas": [
+        "resultados_balance"
+      ],
+      "prioridad_lectura": 36,
+      "estado": "INVESTIGAR_NOTICIAS"
     },
     {
       "ticker": "ALUA",
@@ -210,12 +216,12 @@
       "estado": "INVESTIGAR_NOTICIAS"
     },
     {
-      "ticker": "LOMA",
+      "ticker": "FERR",
       "documentos_cnv": 0,
-      "titulares": 2,
+      "titulares": 1,
       "social_no_verificado": 0,
       "temas": [],
-      "prioridad_lectura": 12,
+      "prioridad_lectura": 6,
       "estado": "INVESTIGAR_NOTICIAS"
     }
   ],

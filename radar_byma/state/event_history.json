@@ -18574,6 +18574,21 @@
       "first_seen": "2027-01-01T17:55:24.943347-03:00",
       "asof_usable": "2027-01-01T17:55:24.943347-03:00",
       "no_es_recomendacion": true
+    },
+    "534ca723855fd3d866aa8fb4df1164b3c5afbae4abf18bba7cb4cd8b2f3909c2": {
+      "ticker": "METR",
+      "published": "2026-12-31T10:29:41-03:00",
+      "title": "Edenor compró el 70% de Metrogas por USD 780 millones y el regulador prohibió trasladar el costo a las tarifas - El Canciller",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOY0xDNU5LdXE3RmpZQ0t3ZmNYQ1lhemRxNTVhc1VBRTFPbEtiaWhXb1JDYjlLWmhtb1R2QXlVamNGMEUwX3AwZ3ZkcURSamZZUTZQaFVFWlN5aThaWlhBcU9tbjNCRWJmaWxROWJIUmhDNlR3djZtMUY0c0ZraC1WcTJTU09GeDRKbHUzYXg3dDc3WEppZ3NGd1NlLVhYSFZuSXRwRm1uc2FJWUJKc3ZsOTdfOHYta0JJSGJKd0VyTkctc2oxVFU4bFhFSkhDMDRmaDZMZm0tUWNyMkJjWFZpWVd5bEo1azlER3FoU04tS1dWemZmYnZ0WUNTV2xXUdIBjAJBVV95cUxOUFg5M2daZENIWlRjNGxMSzNmbnBvSWxSd0lvZjl4elhBd0tOb09uMF9ndnBISmF6WjR1eTBYVElzX1kxV3B2UDRVMGV5OGhqTkFvdGZIcGJWNl93SFNTUEdRTTE0Y3NnMms2SHkxeXA0ZjBUTTl0dW1sSzFvVG1wSTRBZE9CMGdzNkJZZlNncnptYTk4Vkk2RzhSVzh3V0JDU1R0cE5UZC1WLVV6dFcwSUM2eUM1SmRwaHh4SEptM3hTUTlqWG1UR0ZaeWp4a3ZHaWdCN2p4NHZTRHJMZTUwM185SzAxOG15SUpBWWxSUWlLZUpEQ2tYTFB1eFFRaUFoNmhINzA0OXpvYVM3?oc=5",
+      "source": "NEWS_HEADLINE",
+      "topic": "[]",
+      "confidence": "headline_only",
+      "sentiment_score_lexical": 0,
+      "sentiment": "indeterminado",
+      "palabras_coincidentes": [],
+      "first_seen": "2027-01-01T23:01:59.868923-03:00",
+      "asof_usable": "2027-01-01T23:01:59.868923-03:00",
+      "no_es_recomendacion": true
     }
   }
 }
